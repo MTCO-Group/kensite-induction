@@ -1,0 +1,211 @@
+{
+  "settings": {
+    "storageKey": "kensite-induction",
+    "showAnswersOnFail": false,
+    "hrEmail": "hr@kensite.co.uk"
+  },
+
+  "sections": [
+    { "id": "1-welcome", "slides": "slides/1-welcome.json", "quiz": "quizzes/1-welcome.json" },
+    { "id": "2-kensite-way", "slides": "slides/2-kensite-way.json", "quiz": "quizzes/2-kensite-way.json" },
+    { "id": "3-ims", "slides": "slides/3-ims.json", "quiz": "quizzes/3-ims.json", "coraPractical": true },
+    { "id": "4-safety", "slides": "slides/4-safety.json", "quiz": "quizzes/4-safety.json" },
+    { "id": "5-house-rules", "slides": "slides/5-house-rules.json", "quiz": "quizzes/5-house-rules.json" },
+    { "id": "6-pay-and-benefits", "slides": "slides/6-pay-and-benefits.json", "quiz": "quizzes/6-pay-and-benefits.json" },
+    { "id": "7-probation", "slides": "slides/7-probation.json", "quiz": "quizzes/7-probation.json" }
+  ],
+
+  "text": {
+    "general": {
+      "appName": "Kensite Induction",
+      "logoAlt": "Kensite",
+      "askCora": "Ask Cora",
+      "findCoraTitle": "How to find Cora",
+      "findCora": "Open Teams, search for Cora, and send her a message.",
+      "backToSections": "Back to all sections",
+      "passMarkLabel": "80%",
+      "loadError": "Sorry, the induction did not load. Please refresh the page. If it keeps happening, tell your Line Manager.",
+      "storageWarning": "This browser is not saving your progress. Private or incognito browsing can stop it. Please open the link in a normal browser window."
+    },
+
+    "details": {
+      "eyebrow": "Before you start",
+      "title": "Your details",
+      "intro": "These go on your induction record at the end. It takes one minute.",
+      "nameLabel": "Your full name",
+      "namePlaceholder": "First name and surname",
+      "jobTitleLabel": "Your job title",
+      "jobTitlePlaceholder": "As it is on your contract",
+      "startDateLabel": "Your start date",
+      "lineManagerLabel": "Your Line Manager",
+      "lineManagerPlaceholder": "Their full name",
+      "deviceNoteBold": "Use the same device until you finish.",
+      "deviceNote": "Your progress is kept on this tablet or computer, not on a server. If you switch device or browser you will start again.",
+      "summary": "Seven sections. A quiz after each one. 80% to pass.",
+      "startButton": "Start my induction",
+      "saveButton": "Save my details",
+      "missing": "Please fill in all four boxes."
+    },
+
+    "home": {
+      "eyebrow": "Your induction",
+      "title": "Welcome to Kensite",
+      "intro": "Seven sections. A short quiz after each one, with 80% to pass. Go at your own pace and pick up where you left off, on this device.",
+      "progressLabel": "Your progress",
+      "progressCount": "{done} of {total}",
+      "passedLine": "Passed {score} of {total}",
+      "slideLine": "Slide {n} of {total}",
+      "quizReadyLine": "Slides done. Quiz next",
+      "coraNextLine": "Slides done. Try Cora next",
+      "quizInProgressLine": "Quiz: question {n} of {total}",
+      "notPassedLine": "Last try {score} of {total}. Ready when you are",
+      "readyLine": "Ready to start",
+      "lockedFirst": "Locked until section {n} is passed",
+      "locked": "Locked",
+      "statusPassed": "Passed",
+      "statusInProgress": "In progress",
+      "statusNotStarted": "Not started",
+      "start": "Start",
+      "continue": "Continue",
+      "review": "Review",
+      "allDoneTitle": "You have passed all seven sections",
+      "allDoneText": "One last job: send your induction record.",
+      "allDoneButton": "Get my record",
+      "helpTitle": "Stuck, or cannot find something?",
+      "helpText": "Ask Cora on Teams, look in the IMS folder, or ask your Line Manager.",
+      "changeDetails": "Change my details"
+    },
+
+    "slides": {
+      "progress": "Slide {n} of {total}",
+      "back": "Back",
+      "next": "Next",
+      "quizOpensAfter": "The quiz opens after slide {total}",
+      "startQuiz": "Start the quiz",
+      "tryCora": "Next: try Cora",
+      "finishReview": "Back to all sections",
+      "videoNote": "Opens in a new tab"
+    },
+
+    "quiz": {
+      "eyebrow": "{section} quiz",
+      "progress": "Question {n} of {total}",
+      "footnote": "80% to pass: 10 of 12. You can retake the quiz.",
+      "pickTwo": "Choose two answers.",
+      "selected": "Selected",
+      "back": "Back",
+      "next": "Next question",
+      "finish": "Finish the quiz",
+      "askCoraBadge": "You need Cora for this one",
+      "askCoraHint": "The answer is not on the slides. Ask Cora, then choose.",
+      "nextIs": "Question {n} will be",
+      "nextIsOptions": "({count} answers to choose from.)"
+    },
+
+    "result": {
+      "eyebrow": "Section {n} of {total} | {section}",
+      "passTitle": "Passed. {score} of {total}.",
+      "passText": "That is {percent}%. The pass mark is 80%. Your score and number of attempts go on your induction record.",
+      "failTitle": "Not this time. {score} of {total}.",
+      "failText": "That is {percent}%. You need 10 of 12 to pass. Have another look at the slides, then try again. You can retake it as many times as you need.",
+      "missedOne": "One to look at again",
+      "missedMany": "Ones to look at again",
+      "questionLabel": "Question {n}:",
+      "answerLabel": "The answer:",
+      "reviewSlides": "Look at the slides again",
+      "retake": "Retake the quiz",
+      "nextSection": "Start section {n}: {section}",
+      "allPassed": "See what to do next"
+    },
+
+    "help": {
+      "eyebrow": "Help",
+      "title": "Two ways to find anything",
+      "intro": "The IMS is a big system until you know your way around. You do not need to learn it all.",
+      "coraTitle": "Ask Cora",
+      "coraText": "Our AI assistant for everything compliance. Message her on Teams, in your own words, and she finds the SOP, policy or form.",
+      "coraWhere": "Office based: Teams on your computer.\nOperational: Teams on your own tablet.",
+      "imsTitle": "Go to the IMS folder",
+      "imsText": "Everything Cora uses is in the IMS folder on SharePoint. If Cora is not working, it is all there.",
+      "imsWhereTitle": "Where to find it",
+      "imsWhere": "Open SharePoint and go to the folder 01 The Kensite Way - Our IMS. Start with the Master IMS Register.",
+      "stuckBold": "Still stuck?",
+      "stuck": "Ask your Line Manager. That is always the right thing to do.",
+      "resetTitle": "Starting again",
+      "resetText": "This clears your details and progress from this device, so you or someone else can start from the beginning.",
+      "resetButton": "Clear this device and start again",
+      "resetConfirm": "This clears all your details, scores and progress from this device. You cannot undo it. Do you want to carry on?"
+    },
+
+    "cora": {
+      "eyebrow": "Section {n} of {total} | {section} | Practical",
+      "title": "Now try Cora for real",
+      "intro": "Three things to do with Cora now, before the quiz, and a target to take away for the week. You will need what she tells you to answer two of the quiz questions.",
+      "back": "Back to the slides",
+      "steps": [
+        { "title": "Say hello", "text": "Find Cora in your Teams chats and introduce yourself.", "example": "Type: “Hi Cora, I am new. What can you help me with?”" },
+        { "title": "Ask her how something is done", "text": "Ask a real question about the job. Read the answer, and open the SOP she points you to.", "example": "Type: “What do I do if there is a serious accident?”" },
+        { "title": "Ask one of your own", "text": "Ask her something you want to know about your own job. Two quiz questions will need Cora too.", "example": "For example: “Which SOPs cover my role?”" }
+      ],
+      "tickLabel": "I have done this",
+      "targetEyebrow": "Your target for this week",
+      "targetTitle": "Log two real things you notice as you work",
+      "targetLines": [
+        "One with Cora: something that could be safer, quicker or better.",
+        "One with the QR code: a near miss or hazard."
+      ],
+      "targetNote": "Not now. During your first week, as you see them. Your Line Manager will ask you about both at the end of the week.",
+      "notWorkingBold": "Cora not working?",
+      "notWorking": "Tell your Line Manager, and carry on. Everything she uses is in the IMS folder on SharePoint.",
+      "tickHint": "Tick each one off when you have done it",
+      "startQuiz": "I have done all three. Start the quiz",
+      "doneNote": "You did this on {date}.",
+      "continueQuiz": "Go to the quiz"
+    },
+
+    "complete": {
+      "eyebrow": "Induction complete",
+      "title": "Welcome to the team.",
+      "intro": "You have passed all seven sections. One last job: your induction record. It is not saved anywhere else, so it is down to you to send it.",
+      "step1Title": "Download your record",
+      "step1Text": "Save the PDF to this device. Keep a copy for yourself.",
+      "step1Button": "Download my record (PDF)",
+      "step2Title": "Email it to your Line Manager and HR",
+      "step2Text": "Send the PDF to your Line Manager and to hr@kensite.co.uk. The button opens an email to hr@kensite.co.uk. Add your Line Manager, attach the PDF and press send.",
+      "step2Button": "Email my record",
+      "step3Title": "Do it today",
+      "step3Text": "Your induction is not signed off until your Line Manager has your record. They file it with your induction checklist.",
+      "targetsTitle": "Your targets for this week",
+      "targetsText": "Log one thing you have noticed with Cora, and one near miss or hazard with the QR code.",
+      "pdfError": "Sorry, the record could not be made on this device. Please try again, or try another browser on the same device."
+    },
+
+    "email": {
+      "subject": "Induction record: {name}, {date}",
+      "body": "Before you send:\n1. Add your Line Manager, {lineManager}, to this email.\n2. Attach the induction record PDF you downloaded.\n\nHello,\n\nPlease find my induction record attached.\n\n{name}"
+    },
+
+    "record": {
+      "company": "Kensite Services Ltd",
+      "title": "Induction Record",
+      "produced": "Produced by the Kensite Induction app",
+      "nameLabel": "New starter",
+      "jobTitleLabel": "Job title",
+      "startDateLabel": "Start date",
+      "lineManagerLabel": "Line Manager",
+      "statement": "All seven induction sections completed and passed. Induction completed on {date}. Pass mark for every quiz: 80%, which is 10 of 12.",
+      "headers": ["Section", "Score", "%", "Attempts to pass", "Date passed", "Quiz version", "Result"],
+      "scoreCell": "{score} of {total}",
+      "passed": "Passed",
+      "coraTitle": "Cora practical",
+      "coraText": "Completed {date}. Ask Cora questions: {score} of {total} correct.",
+      "attemptsTitle": "Quiz attempts",
+      "attemptsText": "Total attempts across all sections: {n}. The version of each quiz sat is in the table.",
+      "declaration": "I have completed the Kensite induction and understood it. I know where to find the policies and SOPs, and who to ask.",
+      "signStarter": "New starter signature and date",
+      "signManager": "Line Manager signature and date",
+      "footer": "New starter: email this record to your Line Manager and hr@kensite.co.uk. Line Manager: file it with the induction checklist (HR01) in the HR file.",
+      "fileName": "Kensite induction record - {name}.pdf"
+    }
+  }
+}

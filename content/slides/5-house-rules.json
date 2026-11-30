@@ -1,0 +1,378 @@
+{
+  "section": "House Rules",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "New starter induction | Section 5 of 7"
+        },
+        {
+          "type": "heading",
+          "size": "large",
+          "text": "House Rules"
+        },
+        {
+          "type": "text",
+          "style": "lede",
+          "text": "The everyday rules that keep things fair for everyone."
+        },
+        {
+          "type": "text",
+          "style": "foot",
+          "text": "Kensite Services Ltd | New starter induction"
+        }
+      ]
+    },
+    {
+      "id": "adults",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "We treat you as an adult"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "What that means",
+              "text": "We trust you to manage yourself: to be here on time and fit for work, to keep your own records up to date, and to use what Kensite provides."
+            },
+            {
+              "title": "What you get in return",
+              "text": "Clear rules, the same for everyone, and nobody looking over your shoulder. If something is unclear, ask and you will get a straight answer."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "These rules are short on purpose. Where a rule has a policy behind it, the policy number is shown."
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "Your time"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Everyone",
+              "points": [
+                "Your hours and break are set out in your contract",
+                "Be here and ready to work at your start time",
+                "Working hours are for Company business",
+                "Not busy? Say so, and muck in where help is needed"
+              ]
+            },
+            {
+              "title": "If you are hourly paid",
+              "points": [
+                "Clock in and out at the gate turnstile, every time",
+                "Do not walk in or out through the vehicle gate",
+                "Clocking is how your hours are counted, so it is how you get paid",
+                "Overtime must be authorised in advance by the Operations Manager"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Attendance and timekeeping are part of the standard from day one, and are looked at in every probation review."
+        }
+      ]
+    },
+    {
+      "id": "absence",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "If you are ill or going to be late"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "label": "1",
+              "title": "Report it yourself",
+              "text": "Report your absence as set out in PO13, the Absence and Lateness Policy. Do it yourself, every time."
+            },
+            {
+              "label": "2",
+              "title": "Before your start time",
+              "text": "On the first day, and as early as you can."
+            },
+            {
+              "label": "3",
+              "title": "Up to 7 days",
+              "text": "Complete a self-certification when you return."
+            },
+            {
+              "label": "4",
+              "title": "More than 7 days",
+              "text": "Get a fit note from your doctor, weekends included, and send it in."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "You may have a return to work conversation when you are back. It checks you are fit to return."
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "The full rules are in PO13, the Absence and Lateness Policy."
+        }
+      ]
+    },
+    {
+      "id": "phones",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "Phones, breaks and smoking"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Phones",
+              "text": "A quick personal call or a look at your phone on a break is fine. Using work time for personal matters is not."
+            },
+            {
+              "title": "Breaks",
+              "text": "Take the break in your contract. Do not eat hot meals at your desk: use the kitchen or the break areas."
+            },
+            {
+              "title": "Smoking and vaping",
+              "text": "Kensite is a no-smoking site. No smoking or vaping in any building, in the yard or in any Company vehicle. In your break only, and off the premises."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Come back from a break ready to work, and mindful of the people you share a space with. On a customer site, follow their smoking rules. The full rules are in PO14, the No Smoking Policy."
+        }
+      ]
+    },
+    {
+      "id": "dress",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "Dress and kit"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Yard, drivers and site",
+              "points": [
+                "PPE worn wherever it is required: this is the law",
+                "Kensite workwear worn and kept in good condition",
+                "Ask for a replacement when it is worn or damaged"
+              ]
+            },
+            {
+              "title": "Office",
+              "points": [
+                "Business casual: shirts, blouses, polo shirts, trousers, skirts, smart jeans",
+                "No tracksuits, casual shorts or hoodies",
+                "Customers and visitors may be here at any time"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "If you need an adjustment for medical, religious or cultural reasons, speak to your Line Manager in confidence."
+        }
+      ]
+    },
+    {
+      "id": "workplace",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "Leave it better than you found it"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Office",
+              "points": [
+                "Clear desk at the end of the day",
+                "Clean up kitchens and meeting rooms straight after use",
+                "Save work to SharePoint, not your desktop",
+                "Inbox zero: answered or actioned, then archived"
+              ]
+            },
+            {
+              "title": "Yard and vehicles",
+              "points": [
+                "Keep the yard safe, clean and organised",
+                "Report hazards straight away",
+                "Vehicle checks done and defects reported",
+                "Units meet the Kensite Standard before they leave"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "If you see something that needs doing, do it. It is not only the cleaner’s job or your manager’s job."
+        }
+      ]
+    },
+    {
+      "id": "represent",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "Representing Kensite"
+        },
+        {
+          "type": "cards",
+          "layout": "grid",
+          "cards": [
+            {
+              "title": "Confidentiality",
+              "text": "Customer, business and people information stays inside Kensite."
+            },
+            {
+              "title": "Social media",
+              "text": "Nothing confidential, offensive or from a customer site without permission."
+            },
+            {
+              "title": "Press and public",
+              "text": "No public statements about Kensite without the Managing Director’s written authorisation."
+            },
+            {
+              "title": "Gifts",
+              "text": "Anything worth more than £25 from a customer or supplier is disclosed to the Managing Director."
+            },
+            {
+              "title": "Other work",
+              "text": "If you have, or plan to take, another job, tell the Managing Director."
+            },
+            {
+              "title": "IT and AI",
+              "text": "Company systems are for business use. Using the AI tools Kensite provides is expected."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "The detail is in PO22 The Kensite Way, PO07 and PO08."
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "Where to find the rules"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Breathe",
+              "text": "Every current policy, your contract and your documents, on your own account."
+            },
+            {
+              "title": "Cora, or the IMS folder",
+              "text": "Ask Cora on Teams and she finds the policy or SOP. If she is not available, it is all in the IMS folder on SharePoint."
+            },
+            {
+              "title": "Your Line Manager",
+              "text": "Not sure whether something is allowed? Ask before you do it."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "The test from PO22: would I be comfortable explaining this openly? If the answer is no, do not do it."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 5 of 7 | House Rules"
+        },
+        {
+          "type": "heading",
+          "text": "That is section 5"
+        },
+        {
+          "type": "text",
+          "style": "next",
+          "text": "Next: the House Rules quiz. 80% to pass."
+        },
+        {
+          "type": "text",
+          "style": "next",
+          "text": "Then section 6: Pay and Benefits."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "section": "Your Probation",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "New starter induction | Section 7 of 7"
+        },
+        {
+          "type": "heading",
+          "size": "large",
+          "text": "Your Probation"
+        },
+        {
+          "type": "text",
+          "style": "lede",
+          "text": "Twenty weeks. Five stages. You always know where you stand."
+        },
+        {
+          "type": "text",
+          "style": "foot",
+          "text": "Kensite Services Ltd | New starter induction"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "No surprises"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "You know the standard",
+              "text": "Your job description, your weekly number and the five values are shown to you on day one."
+            },
+            {
+              "title": "You know the dates",
+              "text": "Your reviews are in the diary before you start: weeks 4, 8, 12, 16 and 20."
+            },
+            {
+              "title": "You know where you are",
+              "text": "Every review tells you plainly whether you are at standard, and what to work on if you are not."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "We offered you this job because we believe you can do it. Probation is the plan for getting you there, worked through with your Line Manager."
+        }
+      ]
+    },
+    {
+      "id": "stages",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "Five stages"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "label": "Weeks 1 to 4",
+              "title": "Learn",
+              "text": "Induction, your training plan and getting to know the role."
+            },
+            {
+              "label": "Weeks 5 to 8",
+              "title": "Build",
+              "text": "Your weekly number starts. The target builds up in steps."
+            },
+            {
+              "label": "Weeks 9 to 12",
+              "title": "Achieve",
+              "text": "You reach the full standard for the role."
+            },
+            {
+              "label": "Weeks 13 to 16",
+              "title": "Perform",
+              "text": "You hold the standard, week after week."
+            },
+            {
+              "label": "Week 20",
+              "title": "Final gate",
+              "text": "Your final review, where your role is confirmed."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "There is a review at the end of every stage: weeks 4, 8, 12, 16 and 20."
+        }
+      ]
+    },
+    {
+      "id": "measured",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "What you are measured on"
+        },
+        {
+          "type": "cards",
+          "layout": "grid",
+          "cards": [
+            {
+              "title": "Your job description",
+              "text": "Every line of it. Do you understand it, and are you doing it?"
+            },
+            {
+              "title": "Your weekly number",
+              "text": "The one or two numbers your role owns. Recorded from week 5."
+            },
+            {
+              "title": "The five values",
+              "text": "Scored at your reviews, with examples, by your Line Manager."
+            },
+            {
+              "title": "Attendance and timekeeping",
+              "text": "Part of the standard from day one. It does not build up over time."
+            },
+            {
+              "title": "Accuracy, deadlines and safety",
+              "text": "Also at standard from day one."
+            },
+            {
+              "title": "Gets it, Wants it, Able to do it",
+              "text": "A Yes on all three is the standard for holding any role here."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "People’s jobs are the numbers, but also the full role. Both count."
+        }
+      ]
+    },
+    {
+      "id": "week4",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "Your first review: week 4"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Settling In and Role Clarity",
+              "text": "You score yourself against every line of your job description, and raise anything that is unclear."
+            },
+            {
+              "title": "What you bring",
+              "text": "Honest answers. What is going well, what you are unsure of, and what you need to do the job properly."
+            },
+            {
+              "title": "What you leave with",
+              "text": "A clear picture of your weekly number: it starts in week 5, builds up in steps, and reaching it is part of passing probation."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "This review is led by you. Nobody expects you to know everything by week 4. They do expect you to say what you do not know."
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "Your weekly number builds up"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Week",
+            "Target",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "7",
+              "70%",
+              "You are learning the pace"
+            ],
+            [
+              "8",
+              "80%",
+              "Most weeks should be close"
+            ],
+            [
+              "9",
+              "90%",
+              "Nearly there"
+            ],
+            [
+              "10",
+              "95%",
+              "Small gaps only"
+            ],
+            [
+              "11 onwards",
+              "100%",
+              "The full standard for the role"
+            ]
+          ],
+          "firstColumn": "bold"
+        },
+        {
+          "type": "highlight",
+          "text": "The number is pass or fail each week. It is how you and your Line Manager both know, without opinion, how it is going."
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "The build-up is the same for every new starter. Your Line Manager shows you your number on day one."
+        }
+      ]
+    },
+    {
+      "id": "notmet",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "If you are not at standard"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "label": "Week 12",
+              "title": "Told plainly",
+              "text": "Your review says where the gaps are, with examples."
+            },
+            {
+              "label": "Weeks 12 to 16",
+              "title": "Improvement notice",
+              "text": "A clear plan, weekly support and a fair chance to close the gaps."
+            },
+            {
+              "label": "Week 16",
+              "title": "Decision point",
+              "text": "An improvement notice does not run on past week 16."
+            },
+            {
+              "label": "Week 20",
+              "title": "Final gate",
+              "text": "Your role is confirmed in writing. If the standard has still not been met, employment ends."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Not meeting the standard is never an automatic dismissal. It goes to the Managing Director, who decides under PO06."
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "If something in work or life is getting in the way, say so early. A problem raised in time is one we solve together."
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "What each of us brings"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Your Line Manager",
+              "points": [
+                "A training plan for weeks 1 to 4",
+                "Your weekly number, and what good looks like",
+                "Reviews held on the dates in the diary",
+                "Straight, fair feedback with examples"
+              ]
+            },
+            {
+              "title": "You",
+              "points": [
+                "Ask when you do not know",
+                "Own your training and your development",
+                "Hit your number, and say early if you cannot",
+                "Use the feedback you are given"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Results, not stories. Tell us early, and we can help."
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "look": "green",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Induction complete"
+        },
+        {
+          "type": "text",
+          "style": "statement",
+          "text": "Welcome to the team."
+        },
+        {
+          "type": "text",
+          "style": "closing",
+          "text": "Next: the Your Probation quiz. Then your Line Manager walks you through your job description, your training plan and your first week."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "section": "Pay and Benefits",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "New starter induction | Section 6 of 7"
+        },
+        {
+          "type": "heading",
+          "size": "large",
+          "text": "Pay and Benefits"
+        },
+        {
+          "type": "text",
+          "style": "lede",
+          "text": "How you are paid, your time off and what is there for you."
+        },
+        {
+          "type": "text",
+          "style": "foot",
+          "text": "Kensite Services Ltd | New starter induction"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "Your pay"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "The pay period",
+              "text": "You are paid monthly. Each pay covers the 23rd of one month to the 22nd of the next. The 22nd is the cut-off: hours, overtime and absence up to that date go into that month’s pay."
+            },
+            {
+              "title": "Pay day",
+              "text": "The 28th of each month, by bank transfer, for everyone. If the 28th falls on a weekend or bank holiday, it is the nearest working day."
+            },
+            {
+              "title": "Your first pay",
+              "text": "If you start after the 22nd, your first pay is the following month. Your rate or salary is in your contract. If you are hourly paid, you clock in and out at the gate turnstile, and that is what you are paid from."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Check your first payslip. Any query, ask your Line Manager straight away. Payroll is run for us by Mayes, our outsourced payroll provider. Bank details changed? Update them yourself on Breathe."
+        }
+      ]
+    },
+    {
+      "id": "hols",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "Your holidays"
+        },
+        {
+          "type": "figures",
+          "figures": [
+            {
+              "figure": "33",
+              "text": "days a year for full-time staff, including public and bank holidays. Your contract confirms yours."
+            },
+            {
+              "figure": "1 Jan",
+              "text": "to 31 December is the holiday year. Holiday is not carried over."
+            },
+            {
+              "figure": "2",
+              "text": "weeks is the most you can normally take in one go."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Use it. We want you to take your full entitlement within the year."
+        }
+      ]
+    },
+    {
+      "id": "booking",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "Booking a holiday"
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "label": "1",
+              "title": "Request it on Breathe",
+              "text": "A verbal request does not count."
+            },
+            {
+              "label": "2",
+              "title": "Give notice",
+              "text": "Four weeks for a week or more. One week for odd days."
+            },
+            {
+              "label": "3",
+              "title": "Wait for approval",
+              "text": "Your Line Manager approves it on Breathe."
+            },
+            {
+              "label": "4",
+              "title": "Then book",
+              "text": "Do not pay for travel until it is approved."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Requests are first come, first served. In December only one person per department can be off, so ask early."
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "The full rules are in PO12, the Holiday Entitlement and Conditions Policy."
+        }
+      ]
+    },
+    {
+      "id": "shutdown",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "The Christmas shutdown"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "When",
+              "text": "Kensite closes from the last Friday before Christmas to the Monday after New Year. The dates are on Breathe, years ahead."
+            },
+            {
+              "title": "What you need to do",
+              "text": "Keep enough holiday back to cover it. If you do not have enough left, the rest of the period is unpaid."
+            },
+            {
+              "title": "Working through it",
+              "text": "The business is closed. Any cover needed over the period is decided by the Company."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Joining part way through the year? Check on Breathe how many days you have, and plan for the shutdown now."
+        }
+      ]
+    },
+    {
+      "id": "sick",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "If you are off sick"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Sick pay",
+              "text": "Sick pay at Kensite is Statutory Sick Pay, paid when you qualify and have reported your absence in the usual way."
+            },
+            {
+              "title": "Fit notes",
+              "text": "After seven days, weekends included, you need a fit note from your doctor."
+            },
+            {
+              "title": "Sick on holiday",
+              "text": "If you are ill during a booked holiday, tell your Line Manager straight away. With a doctor’s certificate the time can be moved to sick leave."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Reporting absence properly is what protects your pay. Section 5, House Rules, covers how."
+        }
+      ]
+    },
+    {
+      "id": "pension",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "Your pension"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Joining",
+              "text": "If you are eligible, you are enrolled automatically. You do not need to do anything."
+            },
+            {
+              "title": "Contributions",
+              "text": "You pay in from your wages and Kensite pays in too. You are told the amounts when you are enrolled."
+            },
+            {
+              "title": "Your choice",
+              "text": "You can opt out if you do not want to be in the scheme. Our scheme is with The People’s Pension, and the details arrive with your enrolment letter from them."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Any question about your pension, ask your Line Manager."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "Training and development"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "A place to grow",
+              "text": "Kensite is a place where people are encouraged to grow and build a career. As the business grows, so do the opportunities, and you will be supported to take them."
+            },
+            {
+              "title": "What Kensite does",
+              "text": "Books and pays for the training your role needs, and keeps the record on the Training Matrix. Your Line Manager gives you a training plan for your first four weeks."
+            },
+            {
+              "title": "What you do",
+              "points": [
+                "Tell your Line Manager what you want to learn, and where you want to get to",
+                "Turn up to the training booked for you",
+                "Keep your own training in date"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Want to develop? Say so. You will be supported."
+        }
+      ]
+    },
+    {
+      "id": "growth",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "Where this could take you"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "A growing business",
+              "text": "£6.2m this year. £12m by June 2029. £50m by 2036, with a network of depots. Every new depot needs people who already know the Kensite Standard."
+            },
+            {
+              "title": "Your reviews",
+              "text": "Your probation reviews, and then your appraisals, are your time to talk about how it is going and where you want to go next. The policy is PO25."
+            },
+            {
+              "title": "Your ideas count",
+              "text": "Improvements you raise through the 1% Better Log get an owner and get done. People who make things better here get noticed."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "The people who join us now can be the ones who lead what comes next."
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "Life outside work"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Family leave",
+              "text": "Maternity, paternity, adoption and other family leave are all covered. The policy is PO24, on your Breathe account."
+            },
+            {
+              "title": "Flexible working",
+              "text": "You can ask for a change to your hours or where you work. PO27 explains how to ask and how requests are decided."
+            },
+            {
+              "title": "When things are hard",
+              "text": "If work is affecting your health, or life outside work is affecting your job, tell your Line Manager early. PO19 covers stress and the support available."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "We would always rather know, and help, than find out later."
+        }
+      ]
+    },
+    {
+      "id": "provided",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "What is here for you"
+        },
+        {
+          "type": "cards",
+          "layout": "grid",
+          "cards": [
+            {
+              "title": "Kit",
+              "text": "Uniform and PPE for your role, in your size."
+            },
+            {
+              "title": "The workplace",
+              "text": "Refurbished offices and breakout rooms for the yard team, cleaned regularly."
+            },
+            {
+              "title": "The basics",
+              "text": "Tea, milk and snacks."
+            },
+            {
+              "title": "Expenses",
+              "text": "Genuine work expenses are claimed under PO23."
+            },
+            {
+              "title": "Breathe",
+              "text": "Holidays, documents and your personal details in one place, on your phone."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "These are here to make your working day easier. What is contractual is set out in your contract; anything extra is a benefit we choose to provide."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 6 of 7 | Pay and Benefits"
+        },
+        {
+          "type": "heading",
+          "text": "That is section 6"
+        },
+        {
+          "type": "text",
+          "style": "next",
+          "text": "Next: the Pay and Benefits quiz. 80% to pass."
+        },
+        {
+          "type": "text",
+          "style": "next",
+          "text": "Then section 7: Your Probation."
+        }
+      ]
+    }
+  ]
+}

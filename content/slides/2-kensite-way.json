@@ -1,0 +1,997 @@
+{
+  "section": "The Kensite Way",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Kensite and MTCO Group | New starter induction"
+        },
+        {
+          "type": "heading",
+          "size": "large",
+          "text": "The Kensite Way"
+        },
+        {
+          "type": "text",
+          "style": "lede",
+          "text": "Our five values, and the bar we hold each other to."
+        },
+        {
+          "type": "text",
+          "style": "foot",
+          "text": "Based on PO22: Values, Conduct and Professional Standards"
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Welcome"
+        },
+        {
+          "type": "heading",
+          "text": "A high standards business does not happen by accident"
+        },
+        {
+          "type": "text",
+          "style": "lede",
+          "text": "It comes from every person showing up with the right attitude, treating people well, and taking ownership of what they do."
+        },
+        {
+          "type": "text",
+          "style": "attrib",
+          "text": "Chloe Ainscough, Group Managing Director"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "text": "This is not a list of rules designed to trip you up."
+            },
+            {
+              "text": "It is a clear statement of what we stand for and how we behave."
+            },
+            {
+              "text": "It applies to everyone, whatever the role, from day one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Where we are going"
+        },
+        {
+          "type": "heading",
+          "text": "Why the standard matters"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Our vision",
+              "figure": "£50m",
+              "text": "By 2036: Atherton plus a network of depots, every one delivered to the Kensite Standard. The only call a site or project manager needs to make."
+            },
+            {
+              "title": "Our mission",
+              "text": "Service is our business. It always has been.\nWe are the temporary workspace and welfare partner that projects can rely on: high quality, compliant site solutions, delivered safely, efficiently and with great service.\nOur people are empowered to say yes, own the outcome and finish properly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Our five values"
+        },
+        {
+          "type": "heading",
+          "text": "Five values. One bar."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "number": "01",
+              "name": "Above the Line",
+              "text": "We own the outcome."
+            },
+            {
+              "number": "02",
+              "name": "Can Do",
+              "text": "We find the way to say yes."
+            },
+            {
+              "number": "03",
+              "name": "Good to Deal With",
+              "text": "Warm, down to earth and decent."
+            },
+            {
+              "number": "04",
+              "name": "Finished Properly, at Pace",
+              "text": "Done means done, and done promptly."
+            },
+            {
+              "number": "05",
+              "name": "1% Better Every Day",
+              "text": "Everyone improves something."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "Living the values means acting within your training, your competence and your authority. Safety, the law and the Kensite Standard are never traded for speed or a customer request."
+        }
+      ]
+    },
+    {
+      "id": "wclip1",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "video",
+          "label": "Watch | Value 01: Above the Line",
+          "title": "Above and below the line",
+          "by": "Jeff Muir",
+          "link": "https://www.youtube.com/watch?v=PVNFEIL66FM",
+          "linkText": "Play the clip",
+          "prompt": "While you watch: When did you last see someone own a problem that was not theirs?"
+        }
+      ]
+    },
+    {
+      "id": "atl",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 01"
+        },
+        {
+          "type": "heading",
+          "text": "Above the Line"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "We own the outcome. See it. Own it. Solve it. Do it."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Looks like",
+              "points": [
+                "“I’ve hit X, so I’ve done Y, unless you tell me otherwise.”",
+                "Owning a problem you did not create, because it landed with you.",
+                "Calling the customer before they call us.",
+                "Saying early if you cannot deliver what you committed to."
+              ]
+            },
+            {
+              "title": "Does not sound like",
+              "points": [
+                "“No one told me.” “I was waiting.” “Not my remit.”",
+                "Handing the problem back up: “I’ve hit X, what do you want me to do?”",
+                "Noticing something wrong, then moaning to colleagues instead.",
+                "Explaining why it was not your fault before anyone has asked."
+              ],
+              "grey": true
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "The test: could I resolve this myself? If yes, do it. A wall is part of the job, not a reason to stop."
+        }
+      ]
+    },
+    {
+      "id": "wclip2",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "video",
+          "label": "Watch | Value 02: Can Do",
+          "title": "The secret ingredients of great hospitality",
+          "by": "Will Guidara, the hot dog story",
+          "link": "https://www.youtube.com/watch?v=bwcyXcOpWVs",
+          "linkText": "Play the clip",
+          "prompt": "While you watch: What did the hot dog cost, and what was it worth to the customer?"
+        }
+      ]
+    },
+    {
+      "id": "cando",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 02"
+        },
+        {
+          "type": "heading",
+          "text": "Can Do"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "We find the way to say yes."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Looks like",
+              "points": [
+                "Finding the configuration, the swap, the way, when a customer needs something unusual.",
+                "Saying yes with the option and the price that makes it work. The customer makes the call.",
+                "Bringing the workaround, not just the obstacle.",
+                "Acting without being asked when the next step is obvious."
+              ]
+            },
+            {
+              "title": "Does not sound like",
+              "points": [
+                "“We don’t do that.” “It can’t be done.” As the first answer.",
+                "Waiting to be told when the answer is staring at you.",
+                "Treating an unusual request as an imposition.",
+                "Yes at any cost. It has to work for the business too."
+              ],
+              "grey": true
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Saturday delivery? “No problem, here is the price.” Find the yes, then let the customer decide."
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Different muscles"
+        },
+        {
+          "type": "heading",
+          "text": "The same job needs both"
+        },
+        {
+          "type": "table",
+          "header": [
+            "",
+            "Can Do",
+            "Above the Line"
+          ],
+          "rows": [
+            [
+              "It fires when",
+              "Something is asked of you, or blocks you.",
+              "Something goes wrong, or lands on you."
+            ],
+            [
+              "The question",
+              "“Is there a way?”",
+              "“Whose is this?” And the answer is mine."
+            ],
+            [
+              "The instinct",
+              "Find the yes. Find the route around.",
+              "Own it, fix it, no excuses."
+            ],
+            [
+              "Failure mode",
+              "“Can’t be done.” “We don’t do that.”",
+              "“Not my fault.” “I was waiting.”"
+            ]
+          ],
+          "firstColumn": "bold"
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "A customer wants six units on site Friday with a spec we do not normally do. Can Do gets the order. On Thursday transport falls over: Above the Line is the person who owns it, re-routes it, and calls the customer first."
+        }
+      ]
+    },
+    {
+      "id": "wclip3",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "video",
+          "label": "Watch | Value 03: Good to Deal With",
+          "title": "Are you an ideal team player?",
+          "by": "Patrick Lencioni | humble, hungry, smart",
+          "link": "https://www.youtube.com/watch?v=PRh80RyT74I",
+          "linkText": "Play the clip",
+          "prompt": "While you watch: Humble, hungry, smart. Which comes most naturally to you, and which will you work at?"
+        }
+      ]
+    },
+    {
+      "id": "gtdw",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 03"
+        },
+        {
+          "type": "heading",
+          "text": "Good to Deal With"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "Warm, down to earth and decent. With customers and with each other."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Looks like",
+              "points": [
+                "Every call, email and site visit leaves a better impression of Kensite.",
+                "Polite, helpful and responsive, even when the customer is difficult.",
+                "Noticing when a colleague is struggling, and helping.",
+                "Supporting new starters and making them feel part of the team."
+              ]
+            },
+            {
+              "title": "Does not sound like",
+              "points": [
+                "A customer made to feel like an interruption.",
+                "Promising what we cannot keep, just to get off the phone.",
+                "Drama, factions, or running people down behind their backs.",
+                "Warm with customers, cold with the team. It counts both ways."
+              ],
+              "grey": true
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "The standard: treat every customer as you would want to be treated if you were spending your own money."
+        }
+      ]
+    },
+    {
+      "id": "fpwheel",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 04: Finished Properly, at Pace | The happy customer flywheel"
+        },
+        {
+          "type": "columns",
+          "columns": [
+            [
+              {
+                "type": "wheel",
+                "description": "Flywheel: a happy customer in the centre, surrounded by six things they need from us: say yes, right unit, on time every time, fixed fast, billed right, safe and compliant",
+                "spokes": [
+                  "Say yes",
+                  "Right unit",
+                  "On time, every time",
+                  "Fixed fast",
+                  "Billed right",
+                  "Safe and compliant"
+                ],
+                "centre": "Happy customer"
+              }
+            ],
+            [
+              {
+                "type": "heading",
+                "text": "Everyone owns a spoke"
+              },
+              {
+                "type": "table",
+                "header": [
+                  "The customer needs",
+                  "Who they are relying on"
+                ],
+                "rows": [
+                  [
+                    "Say yes",
+                    "Hire desk and sales"
+                  ],
+                  [
+                    "Right unit",
+                    "Yard"
+                  ],
+                  [
+                    "On time, every time",
+                    "Transport and drivers"
+                  ],
+                  [
+                    "Fixed fast",
+                    "Field and repairs"
+                  ],
+                  [
+                    "Billed right",
+                    "Hire desk and accounts"
+                  ],
+                  [
+                    "Safe and compliant",
+                    "All of us"
+                  ]
+                ],
+                "firstColumn": "bold"
+              },
+              {
+                "type": "highlight",
+                "text": "Your part is visible to everyone after you. Finish it properly and the whole wheel turns. Leave it and it stops."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fpstory",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 04: Finished Properly, at Pace | Two Kensite stories"
+        },
+        {
+          "type": "heading",
+          "text": "How “nearly finished” breaks the wheel"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "In the yard: the swap",
+              "points": [
+                "A unit is on the contract and due out in two days. It needs more work than there is time for.",
+                "It gets swapped for another at the unit door. Quick decision, right call.",
+                "Nobody puts the new unit number on the contract. The lorry leaves.",
+                "We now do not know which unit is on that site, and we cannot bill until someone finds out."
+              ]
+            },
+            {
+              "title": "In the office: the off-hire",
+              "points": [
+                "A customer emails to off-hire a unit. It is read, and left to enter “later”.",
+                "The unit comes back to Atherton, but on the system it is still on site.",
+                "The contract keeps billing. Weeks on, the customer queries the invoice.",
+                "We investigate, apologise and raise a credit note for money we never earned."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Both jobs were 95% done and each broke a spoke. Two more minutes, at the time, keeps the wheel turning. That is in your hands."
+        }
+      ]
+    },
+    {
+      "id": "fpcost",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 04: Finished Properly, at Pace | What it costs us"
+        },
+        {
+          "type": "heading",
+          "text": "The prize for finishing properly"
+        },
+        {
+          "type": "figures",
+          "figures": [
+            {
+              "figure": "£311,708",
+              "text": "handed back in credit notes, 1 January to 5 August 2026"
+            },
+            {
+              "figure": "21",
+              "text": "new 32ft cabins that money buys when we keep it. On hire and earning."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "figure": "457",
+              "text": "credit notes in that period. Each one a job that was nearly finished."
+            },
+            {
+              "figure": "£11,545",
+              "text": "for each of the 27 people in the business. That is the size of the difference each person can make."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "It is already coming down. Every job finished properly, first time, keeps it there and buys the next cabin."
+        }
+      ]
+    },
+    {
+      "id": "fpap",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 04"
+        },
+        {
+          "type": "heading",
+          "text": "Finished Properly, at Pace"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "Done means done, and done promptly. Right First Time."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Looks like",
+              "points": [
+                "Units go out to the Kensite Standard, with everything the customer ordered, when we said.",
+                "The right unit number on the contract before it leaves the yard.",
+                "The delivery confirmed with the customer, not assumed.",
+                "Queries, credits and actions closed promptly."
+              ]
+            },
+            {
+              "title": "Does not sound like",
+              "points": [
+                "“It’ll do.” It is either to the Kensite Standard or it is not finished.",
+                "“I’ll tidy the paperwork up later.”",
+                "Fast but half done: delivered but not on the contract, done but not billed.",
+                "Polishing one job while the queue grows."
+              ],
+              "grey": true
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "The test: is it delivered, confirmed, on the contract and billed? If it is not yes to all four, it is not finished."
+        }
+      ]
+    },
+    {
+      "id": "wclip5",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "video",
+          "label": "Watch | Value 05: 1% Better Every Day",
+          "title": "Marginal Gains",
+          "by": "British Cycling, Sir Dave Brailsford and the 1% principle",
+          "link": "https://www.youtube.com/watch?v=DWSuHPQId4c",
+          "linkText": "Play the clip",
+          "prompt": "While you watch: What is one small thing you could make better in your first month?"
+        }
+      ]
+    },
+    {
+      "id": "onepct",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 05"
+        },
+        {
+          "type": "heading",
+          "text": "1% Better Every Day"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "Everyone improves something. Spot it, log it, fix it."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Looks like",
+              "points": [
+                "Telling Cora about a problem or a smarter way, so it goes in the 1% Better Log and gets actioned.",
+                "Challenging how it has always been done when there is a better way.",
+                "Using AI and the systems Kensite provides to improve how your work gets done.",
+                "Following an improvement through to done."
+              ]
+            },
+            {
+              "title": "Does not sound like",
+              "points": [
+                "The same problem moaned about, never logged, never fixed.",
+                "“We’ve always done it this way.”",
+                "Keeping ideas to yourself because improving things is someone else’s job.",
+                "Resisting a new system, then working around it."
+              ],
+              "grey": true
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Raising a problem is not moaning. Bring it to the right person, with a view to getting it fixed."
+        }
+      ]
+    },
+    {
+      "id": "cora",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Value 05 | 1% Better Every Day"
+        },
+        {
+          "type": "heading",
+          "text": "Meet Cora"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "Spot it. Tell Cora. Cora asks why. Cora chases it to done."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Who Cora is",
+              "text": "Cora is our AI assistant for everything compliance. She lives in Microsoft Teams. Tell her about a problem and she runs it through the 1% Better Log. Ask her how something is done and she finds the SOP for you. If she is not available, it is all in the IMS folder."
+            },
+            {
+              "title": "How to reach her",
+              "points": [
+                "Office based: open Teams on your computer",
+                "Operational: open Teams on your own tablet",
+                "Find Cora in your chats",
+                "Type what you have seen, or what you need, in your own words"
+              ]
+            },
+            {
+              "title": "What to use her for",
+              "points": [
+                "Something that went wrong, or nearly did",
+                "An idea that would save time or money",
+                "“How do I do this?” and she finds the SOP",
+                "“Where is this form?” and she points you to it"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Try it now. Open Teams, find Cora and say hello. Then, this week, tell her one thing you have noticed."
+        }
+      ]
+    },
+    {
+      "id": "straight",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "How we work together"
+        },
+        {
+          "type": "heading",
+          "text": "Straight and Fair"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Straight",
+              "text": "Say it honestly, directly, in the moment. Do not stay quiet and hope it fixes itself, or moan to others instead of telling the person."
+            },
+            {
+              "title": "Fair",
+              "text": "Aim at the problem, the process or the standard. Never at the person. Nobody comes to work wanting to do a bad job."
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "For example",
+              "text": "A colleague is not wearing PPE on site. Do not walk past. Tell them calmly and directly: “You need your PPE on.” If they refuse or repeat it, escalate it.",
+              "grey": true
+            },
+            {
+              "title": "One team",
+              "text": "“That is not my job” is not something we say when the team needs help. If one person fails, Kensite fails, so we muck in.",
+              "grey": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scoring",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "How the values are used"
+        },
+        {
+          "type": "heading",
+          "text": "We score them, with evidence"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Mark",
+            "What it means",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "++",
+              "Lives it most of the time. A role model for this value.",
+              "Recognised, publicly and in reviews."
+            ],
+            [
+              "+",
+              "Reliably lives it.",
+              "On the bar. Keep going."
+            ],
+            [
+              "+/−",
+              "Sometimes does, sometimes does not.",
+              "Coached, supported and expected to move up."
+            ],
+            [
+              "−",
+              "Does not live it most of the time.",
+              "Addressed, informally or formally depending on the facts."
+            ]
+          ],
+          "firstColumn": "mark"
+        },
+        {
+          "type": "highlight",
+          "text": "The bar: any mix of ++ and + across the five values, with no more than one +/− and never a −. Plus a Yes on all three: Gets it, Wants it, Able to do it."
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Professional standards"
+        },
+        {
+          "type": "heading",
+          "text": "The minimum, every day"
+        },
+        {
+          "type": "cards",
+          "layout": "grid",
+          "cards": [
+            {
+              "title": "Safety and quality",
+              "text": "Non-negotiable. Wear the PPE, call out unsafe behaviour, never send out work you would not put your name on."
+            },
+            {
+              "title": "Respect",
+              "text": "Also non-negotiable. No bullying, harassment or discrimination, from colleagues, customers or suppliers. Report it straight away."
+            },
+            {
+              "title": "Honesty",
+              "text": "In every dealing. Falsifying records or concealing information is a serious breach."
+            },
+            {
+              "title": "Customers and suppliers",
+              "text": "Do not promise what we cannot keep. Gifts or hospitality worth more than £25 are disclosed to the MD."
+            },
+            {
+              "title": "Representing Kensite",
+              "text": "Nothing confidential or offensive on social media. No public statements without the MD’s written authorisation."
+            },
+            {
+              "title": "Time, kit and workplace",
+              "text": "Hours, vehicles and tools are for Company business. Uniform and PPE where required, business casual in the office. Clean up after yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concern",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "When something is not right"
+        },
+        {
+          "type": "heading",
+          "text": "Raise it. These are the routes."
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "label": "1",
+              "title": "The person",
+              "text": "Directly, calmly and promptly, using Straight and Fair."
+            },
+            {
+              "label": "2",
+              "title": "Your line manager",
+              "text": "Where you have tried direct, or it does not feel appropriate."
+            },
+            {
+              "label": "3",
+              "title": "The Managing Director",
+              "text": "Or, if the concern is about the MD, another Director or the Group Chairman."
+            },
+            {
+              "label": "4",
+              "title": "Whistleblowing",
+              "text": "PO16, for potential wrongdoing, legal breaches or serious regulatory matters."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Raising a concern is not “grassing”. It is operating Above the Line. Nobody is penalised for raising a genuine concern."
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "You never have to go to the person first. For bullying, harassment or a serious safety risk, go straight to your line manager or a Director."
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "Breaches of the Code are dealt with under PO06. Persistent failure to meet the standard counts, not only single serious incidents."
+        }
+      ]
+    },
+    {
+      "id": "first30",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Your first four weeks"
+        },
+        {
+          "type": "heading",
+          "text": "How to start well here"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "You are not here to fit in quietly. You are here to help make Kensite better."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "What we expect",
+              "points": [
+                "Ask. Nobody expects you to know it all yet. They do expect you to ask.",
+                "Own what lands on you from day one, however small.",
+                "Results, not stories. If something will get in the way, tell us early, while there is time to help.",
+                "Log your first 1% improvement. Fresh eyes see what we have stopped noticing."
+              ]
+            },
+            {
+              "title": "The attitude that works",
+              "points": [
+                "Bring energy. Every challenge is a chance to show what you can do.",
+                "Say what you see. Feedback goes in every direction here, including upwards.",
+                "Take feedback well and use it.",
+                "Muck in. “That is not my job” is not something we say."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "The structure is flat and the MD’s door is open. Bring the problem, and your view on how to fix it."
+        }
+      ]
+    },
+    {
+      "id": "quiz",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Your turn"
+        },
+        {
+          "type": "heading",
+          "text": "The values quiz"
+        },
+        {
+          "type": "figures",
+          "figures": [
+            {
+              "figure": "12",
+              "text": "questions, all based on real situations at Kensite."
+            },
+            {
+              "figure": "10",
+              "text": "correct answers to pass. Below that, we go back over the values you missed and you retake it."
+            },
+            {
+              "figure": "1",
+              "text": "sign-off with your line manager on your induction checklist (HR01) once it is done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "close",
+      "look": "green",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "The Kensite Way"
+        },
+        {
+          "type": "text",
+          "style": "statement",
+          "text": "If you work here, this is the bar."
+        },
+        {
+          "type": "text",
+          "style": "closing",
+          "text": "Own the outcome. Find the way to say yes. Be good to deal with. Finish properly, at pace. Make Kensite 1% better every day."
+        }
+      ]
+    }
+  ]
+}

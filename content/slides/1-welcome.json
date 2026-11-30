@@ -1,0 +1,402 @@
+{
+  "section": "Welcome to Kensite",
+  "slides": [
+    {
+      "id": "cover",
+      "look": "green",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "New starter induction | Section 1 of 7"
+        },
+        {
+          "type": "heading",
+          "size": "large",
+          "text": "Welcome to Kensite"
+        },
+        {
+          "type": "text",
+          "style": "lede",
+          "text": "Who we are, what we do and where we are going."
+        },
+        {
+          "type": "text",
+          "style": "foot",
+          "text": "Kensite Services Ltd | New starter induction"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "Before we start"
+        },
+        {
+          "type": "text",
+          "style": "tagline",
+          "text": "By today, everything on your pre-start checklist should be done."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "On Breathe",
+              "points": [
+                "Your contract, signed",
+                "Your job description, signed",
+                "Your personal details: address, National Insurance number, bank details and emergency contact",
+                "Your health declaration (HR30), completed",
+                "The policies, looked through"
+              ]
+            },
+            {
+              "title": "With us",
+              "points": [
+                "Right to work evidence",
+                "P45 or HMRC starter checklist",
+                "Driving licence and DVLA check code, if your role drives",
+                "Qualifications and cards for your role"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Anything not done? Tell your Line Manager now. Right to work is checked before any work is done."
+        }
+      ]
+    },
+    {
+      "id": "whatwedo",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "We don’t rent cabins. We look after people."
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "What we hire",
+              "points": [
+                "Site offices, canteens and drying rooms",
+                "Toilets, showers and welfare units",
+                "Storage containers and stores",
+                "Delivered, installed, serviced and collected"
+              ]
+            },
+            {
+              "title": "Who we work for",
+              "points": [
+                "Construction and civil engineering contractors",
+                "Housebuilders and local authorities",
+                "Businesses and private customers who need space on site"
+              ]
+            },
+            {
+              "title": "Why it matters",
+              "points": [
+                "A site cannot start without us",
+                "Their people often spend a year or more in our units",
+                "Warm, dry, safe and looked after: that is what we sell"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "We are based in Atherton, Greater Manchester, and we have been doing this since 1988."
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "Built on can-do service. Now built to last."
+        },
+        {
+          "type": "steps",
+          "steps": [
+            {
+              "label": "1988",
+              "title": "Established",
+              "text": "Kensite starts out, and builds a reputation on finding the way to say yes."
+            },
+            {
+              "label": "2019",
+              "title": "New owners",
+              "text": "The Ainscough family acquires Kensite and starts investing in the fleet."
+            },
+            {
+              "label": "2024",
+              "title": "New leadership",
+              "text": "A decision is made: raise the standard everywhere."
+            },
+            {
+              "label": "2026",
+              "title": "Where we are",
+              "text": "Three ISO standards, five values, a new structure and a plan to 2036."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "Where we are now"
+        },
+        {
+          "type": "figures",
+          "figures": [
+            {
+              "figure": "3",
+              "text": "ISO standards: 9001 for quality, 14001 for the environment and 45001 for health and safety, won in November 2026."
+            },
+            {
+              "figure": "64",
+              "text": "procedures. One way of working, written down in The Kensite Way."
+            },
+            {
+              "figure": "112",
+              "text": "toolbox talks. Safety owned by the people doing the work."
+            },
+            {
+              "figure": "5",
+              "text": "values. The bar for everyone who works here."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "You are joining a business that has done the hard work of writing down how it does things. Your job is to use it and improve it."
+        }
+      ]
+    },
+    {
+      "id": "going",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "Where we are going"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Our mission",
+              "text": "Service is our business. It always has been. We are the temporary workspace and welfare partner that projects can rely on: high quality, compliant site solutions, delivered safely, efficiently and with great service."
+            },
+            {
+              "title": "Our vision",
+              "text": "By 2036 Kensite will be a £50m business: Atherton plus a network of depots, every one delivered to the Kensite Standard. The only call a site or project manager needs to make."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "£6.2m this year. £12m by June 2029. £50m by 2036. Every new depot needs people who already live the Kensite Standard."
+        }
+      ]
+    },
+    {
+      "id": "group",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "Part of something bigger: MTCO Group"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Kensite",
+              "text": "Portable workspace and welfare. The engine of the group, and where the standard is set."
+            },
+            {
+              "title": "AES",
+              "text": "Ainscough Environmental Services and Haulage. In-group transport and servicing behind every hire."
+            },
+            {
+              "title": "Shared across the group",
+              "text": "Finance, AI and systems, health and safety, HR and marketing."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Because transport and servicing sit in the group, we control the standard and who gets prioritised."
+        }
+      ]
+    },
+    {
+      "id": "teams",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "How Kensite fits together"
+        },
+        {
+          "type": "cards",
+          "layout": "grid",
+          "cards": [
+            {
+              "title": "Hire desk and sales",
+              "text": "Quotes, orders, off-hires and looking after customer accounts."
+            },
+            {
+              "title": "Yard and workshop",
+              "text": "Prepares, repairs and checks every unit before it goes out and when it comes back."
+            },
+            {
+              "title": "Transport and servicing",
+              "text": "Delivers, collects and services units on site, through AES."
+            },
+            {
+              "title": "Field",
+              "text": "Installs, site set-up and repairs at the customer’s site."
+            },
+            {
+              "title": "Finance and accounts",
+              "text": "Invoicing, credit control, purchasing and payroll."
+            },
+            {
+              "title": "Systems and compliance",
+              "text": "The IMS, our AI tools and the systems everyone works in."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "Nobody works in isolation here. Your Line Manager will introduce you to the people behind each team today."
+        }
+      ]
+    },
+    {
+      "id": "howinduction",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "How your induction works"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Section",
+            "What it covers"
+          ],
+          "rows": [
+            [
+              "1. Welcome to Kensite",
+              "Who we are and where we are going"
+            ],
+            [
+              "2. The Kensite Way",
+              "Our five values and the standard we hold each other to"
+            ],
+            [
+              "3. The IMS",
+              "How we work, the policies and SOPs, and where to find everything"
+            ],
+            [
+              "4. Safety Essentials",
+              "How everyone goes home safe"
+            ],
+            [
+              "5. House Rules",
+              "Hours, absence, dress and the everyday rules"
+            ],
+            [
+              "6. Pay and Benefits",
+              "Pay, holidays, pension and what is there for you"
+            ],
+            [
+              "7. Your Probation",
+              "Your first twenty weeks and how you are supported"
+            ]
+          ],
+          "firstColumn": "bold"
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "Each section ends with a short quiz, with 80% to pass. Your Line Manager also walks you round the site in person: fire call points, escape routes and the assembly point, first aid, your kit and your work area."
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "look": "dark",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 1 of 7 | Welcome to Kensite"
+        },
+        {
+          "type": "heading",
+          "text": "That is section 1"
+        },
+        {
+          "type": "text",
+          "style": "next",
+          "text": "Next: the Welcome to Kensite quiz. 80% to pass."
+        },
+        {
+          "type": "text",
+          "style": "next",
+          "text": "Then section 2: The Kensite Way."
+        }
+      ]
+    }
+  ]
+}

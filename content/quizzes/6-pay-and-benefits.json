@@ -1,0 +1,307 @@
+{
+ "section": "Pay and Benefits",
+ "version": "1.0",
+ "passMark": 10,
+ "questions": [
+  {
+   "number": 1,
+   "question": "When is pay day?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The last Friday of the month"
+    },
+    {
+     "letter": "B",
+     "text": "The 1st of the month"
+    },
+    {
+     "letter": "C",
+     "text": "The 22nd of the month"
+    },
+    {
+     "letter": "D",
+     "text": "The 28th of the month"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 2,
+   "question": "What period does each month's pay cover?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The 23rd of one month to the 22nd of the next"
+    },
+    {
+     "letter": "B",
+     "text": "The 1st to the last day of the month"
+    },
+    {
+     "letter": "C",
+     "text": "The 28th to the 27th"
+    },
+    {
+     "letter": "D",
+     "text": "The four weeks before pay day"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "You start on the 25th of the month. When is your first pay?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Three days later, on the 28th"
+    },
+    {
+     "letter": "B",
+     "text": "The 28th of the following month"
+    },
+    {
+     "letter": "C",
+     "text": "At the end of your first week"
+    },
+    {
+     "letter": "D",
+     "text": "After your week 4 review"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 4,
+   "question": "Something looks wrong on your payslip. Who do you ask?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Mayes, directly"
+    },
+    {
+     "letter": "B",
+     "text": "A colleague"
+    },
+    {
+     "letter": "C",
+     "text": "Your Line Manager"
+    },
+    {
+     "letter": "D",
+     "text": "Nobody, it will correct itself"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 5,
+   "question": "How much holiday does a full-time member of staff get in a year?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "20 days plus bank holidays"
+    },
+    {
+     "letter": "B",
+     "text": "28 days including bank holidays"
+    },
+    {
+     "letter": "C",
+     "text": "25 days plus bank holidays"
+    },
+    {
+     "letter": "D",
+     "text": "33 days including bank holidays"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 6,
+   "question": "How do you ask for a holiday?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "On Breathe"
+    },
+    {
+     "letter": "B",
+     "text": "Tell your Line Manager in passing"
+    },
+    {
+     "letter": "C",
+     "text": "Send a text"
+    },
+    {
+     "letter": "D",
+     "text": "Write it on the wall planner"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 7,
+   "question": "You want a full week off. How much notice do you need to give?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "One week"
+    },
+    {
+     "letter": "B",
+     "text": "Four weeks"
+    },
+    {
+     "letter": "C",
+     "text": "Two days"
+    },
+    {
+     "letter": "D",
+     "text": "Three months"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "You have found cheap flights. When should you book them?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Straight away, before the price goes up"
+    },
+    {
+     "letter": "B",
+     "text": "As soon as you have sent the request"
+    },
+    {
+     "letter": "C",
+     "text": "Once your holiday is approved on Breathe"
+    },
+    {
+     "letter": "D",
+     "text": "It does not matter"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 9,
+   "question": "What do you need to do about the Christmas shutdown?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Nothing, it is extra paid leave"
+    },
+    {
+     "letter": "B",
+     "text": "Work from home"
+    },
+    {
+     "letter": "C",
+     "text": "Book it as sick leave"
+    },
+    {
+     "letter": "D",
+     "text": "Keep enough holiday back to cover it"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 10,
+   "question": "How do you join the pension scheme?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "If you are eligible, you are enrolled automatically"
+    },
+    {
+     "letter": "B",
+     "text": "You apply after probation"
+    },
+    {
+     "letter": "C",
+     "text": "You ask payroll"
+    },
+    {
+     "letter": "D",
+     "text": "You set up your own"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 11,
+   "question": "Your bank details change. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Email the Managing Director"
+    },
+    {
+     "letter": "B",
+     "text": "Update them yourself on Breathe"
+    },
+    {
+     "letter": "C",
+     "text": "Tell a colleague in accounts"
+    },
+    {
+     "letter": "D",
+     "text": "Wait for your next payslip"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 12,
+   "question": "You want to learn a new skill and move on in the business. What does the induction say to do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Wait to be noticed"
+    },
+    {
+     "letter": "B",
+     "text": "Look for a job elsewhere"
+    },
+    {
+     "letter": "C",
+     "text": "Tell your Line Manager. You will be supported"
+    },
+    {
+     "letter": "D",
+     "text": "Pay for a course yourself and say nothing"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  }
+ ]
+}

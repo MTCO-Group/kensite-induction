@@ -1,0 +1,317 @@
+{
+ "section": "House Rules",
+ "version": "1.0",
+ "passMark": 10,
+ "questions": [
+  {
+   "number": 1,
+   "question": "Kensite says \"we treat you as an adult\". What does that mean?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "There are no rules"
+    },
+    {
+     "letter": "B",
+     "text": "Your Line Manager will remind you of everything"
+    },
+    {
+     "letter": "C",
+     "text": "We trust you to manage yourself: on time, fit for work, records up to date"
+    },
+    {
+     "letter": "D",
+     "text": "You can set your own hours"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 2,
+   "question": "You are hourly paid. How are your hours counted?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "By clocking in and out at the gate turnstile, every time"
+    },
+    {
+     "letter": "B",
+     "text": "Your Line Manager writes them down"
+    },
+    {
+     "letter": "C",
+     "text": "You fill in a timesheet at the end of the month"
+    },
+    {
+     "letter": "D",
+     "text": "They are assumed from your contract"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "You are asked to stay late to finish a job. What needs to happen for it to count as overtime?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Nothing, extra time is always paid"
+    },
+    {
+     "letter": "B",
+     "text": "It must be authorised in advance by the Operations Manager"
+    },
+    {
+     "letter": "C",
+     "text": "You tell payroll afterwards"
+    },
+    {
+     "letter": "D",
+     "text": "A colleague confirms it"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 4,
+   "question": "You have finished your work and have nothing to do. What is the right thing to do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Look busy"
+    },
+    {
+     "letter": "B",
+     "text": "Go home early"
+    },
+    {
+     "letter": "C",
+     "text": "Catch up on personal messages"
+    },
+    {
+     "letter": "D",
+     "text": "Say so, and help where it is needed"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 5,
+   "question": "You are off sick for nine days, including a weekend. What do you need?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "A fit note from your doctor"
+    },
+    {
+     "letter": "B",
+     "text": "Nothing"
+    },
+    {
+     "letter": "C",
+     "text": "A text to a colleague"
+    },
+    {
+     "letter": "D",
+     "text": "A self-certification only"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 6,
+   "question": "Where is smoking and vaping allowed?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Anywhere outside"
+    },
+    {
+     "letter": "B",
+     "text": "In a Company vehicle with the window open"
+    },
+    {
+     "letter": "C",
+     "text": "Only in your break, and off the premises"
+    },
+    {
+     "letter": "D",
+     "text": "In your own vehicle on site"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 7,
+   "question": "Which two of these are not acceptable to wear in the office? Pick two.",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Smart jeans"
+    },
+    {
+     "letter": "B",
+     "text": "A shirt"
+    },
+    {
+     "letter": "C",
+     "text": "Trousers"
+    },
+    {
+     "letter": "D",
+     "text": "Casual shorts"
+    },
+    {
+     "letter": "E",
+     "text": "A polo shirt"
+    },
+    {
+     "letter": "F",
+     "text": "A hoodie"
+    }
+   ],
+   "answer": [
+    "D",
+    "F"
+   ],
+   "pick": 2
+  },
+  {
+   "number": 8,
+   "question": "A supplier gives you a gift worth about £40. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Keep it and say nothing"
+    },
+    {
+     "letter": "B",
+     "text": "Share it with the team and say nothing"
+    },
+    {
+     "letter": "C",
+     "text": "Sell it"
+    },
+    {
+     "letter": "D",
+     "text": "Disclose it to the Managing Director"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 9,
+   "question": "You take a good photo on a customer's site. Can you post it on your own social media?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Not without permission"
+    },
+    {
+     "letter": "B",
+     "text": "Yes, if it looks professional"
+    },
+    {
+     "letter": "C",
+     "text": "Yes, if you do not name the customer"
+    },
+    {
+     "letter": "D",
+     "text": "Yes, if it is after working hours"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 10,
+   "question": "Where should work documents be saved?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "On your desktop"
+    },
+    {
+     "letter": "B",
+     "text": "On a USB stick"
+    },
+    {
+     "letter": "C",
+     "text": "On SharePoint"
+    },
+    {
+     "letter": "D",
+     "text": "In your personal email"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 11,
+   "question": "You are thinking of taking a second job at weekends. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Nothing, it is your own time"
+    },
+    {
+     "letter": "B",
+     "text": "Tell the Managing Director"
+    },
+    {
+     "letter": "C",
+     "text": "Tell a colleague"
+    },
+    {
+     "letter": "D",
+     "text": "Wait until someone asks"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 12,
+   "question": "You are not sure whether something is allowed. What is the test from The Kensite Way?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Has anyone else done it?"
+    },
+    {
+     "letter": "B",
+     "text": "Would anyone find out?"
+    },
+    {
+     "letter": "C",
+     "text": "Is it written down anywhere?"
+    },
+    {
+     "letter": "D",
+     "text": "Would I be comfortable explaining this openly?"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  }
+ ]
+}

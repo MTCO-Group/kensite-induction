@@ -1,0 +1,307 @@
+{
+ "section": "The Kensite Way",
+ "version": "1.0",
+ "passMark": 10,
+ "questions": [
+  {
+   "number": 1,
+   "question": "You are helping load a delivery and notice the order shows a furniture pack that is not on the vehicle. You did not pick the order. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Say nothing. Someone else picked it."
+    },
+    {
+     "letter": "B",
+     "text": "Mention it to a colleague at break."
+    },
+    {
+     "letter": "C",
+     "text": "Stop, get it sorted before the vehicle leaves, and tell whoever needs to know."
+    },
+    {
+     "letter": "D",
+     "text": "Let it go and wait to see if the customer rings."
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 2,
+   "question": "You hit a snag on a job your manager gave you. Which message is Above the Line?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "\"I've hit X, what do you want me to do?\""
+    },
+    {
+     "letter": "B",
+     "text": "\"I've hit X, so I've done Y, unless you tell me otherwise.\""
+    },
+    {
+     "letter": "C",
+     "text": "\"No one told me about X.\""
+    },
+    {
+     "letter": "D",
+     "text": "No message. You wait to be asked."
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "A customer asks for a Saturday delivery, which we do not normally offer. What is the Can Do answer?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "\"We don't do Saturdays.\""
+    },
+    {
+     "letter": "B",
+     "text": "\"Yes\", without checking, and hope transport can manage."
+    },
+    {
+     "letter": "C",
+     "text": "\"I'll have to ask. Ring back next week.\""
+    },
+    {
+     "letter": "D",
+     "text": "Check what it would take, then: \"No problem, here is the price.\" The customer makes the call."
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 4,
+   "question": "Which statement is right?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Can Do is how we treat opportunities. Above the Line is how we treat problems."
+    },
+    {
+     "letter": "B",
+     "text": "They are two names for the same thing."
+    },
+    {
+     "letter": "C",
+     "text": "Can Do is for sales. Above the Line is for the yard."
+    },
+    {
+     "letter": "D",
+     "text": "Above the Line only applies to managers."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 5,
+   "question": "A customer is being difficult on the phone about a delivery time. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Match their tone so they know where they stand."
+    },
+    {
+     "letter": "B",
+     "text": "Promise a time you know we cannot hit, so the call ends."
+    },
+    {
+     "letter": "C",
+     "text": "Stay polite and helpful, be honest about what we can do, and follow it through."
+    },
+    {
+     "letter": "D",
+     "text": "Transfer them to someone else without explaining."
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 6,
+   "question": "A new starter on your team looks unsure and is falling behind in their first week. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Leave them to it. Everyone learns the hard way."
+    },
+    {
+     "letter": "B",
+     "text": "Tell the others they are slow."
+    },
+    {
+     "letter": "C",
+     "text": "Wait for their manager to notice."
+    },
+    {
+     "letter": "D",
+     "text": "Check in, show them how, and make them feel part of the team."
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 7,
+   "question": "What is the full test for whether a hire job is finished?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Delivered, confirmed, on the contract and billed."
+    },
+    {
+     "letter": "B",
+     "text": "Delivered and signed for."
+    },
+    {
+     "letter": "C",
+     "text": "Loaded and gone from the yard."
+    },
+    {
+     "letter": "D",
+     "text": "Delivered, with the paperwork to be tidied up later."
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "You have prepared a unit and spot a defect just as the vehicle arrives to collect it. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "\"It'll do.\" Send it."
+    },
+    {
+     "letter": "B",
+     "text": "Flag it before it goes and help fix it, so it leaves to the Kensite Standard."
+    },
+    {
+     "letter": "C",
+     "text": "Send it and deal with it if the customer complains."
+    },
+    {
+     "letter": "D",
+     "text": "Spend the rest of the day perfecting every detail of that one unit while the others wait."
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 9,
+   "question": "The same problem causes rework in your area every week. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Complain about it with colleagues."
+    },
+    {
+     "letter": "B",
+     "text": "Quietly work around it."
+    },
+    {
+     "letter": "C",
+     "text": "Log it in the 1% Better Log with a suggestion, and follow it through."
+    },
+    {
+     "letter": "D",
+     "text": "Assume management already knows."
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 10,
+   "question": "What is the difference between raising a problem and moaning?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "There is none."
+    },
+    {
+     "letter": "B",
+     "text": "Raising a problem means bringing it to the right person with a view to getting it fixed."
+    },
+    {
+     "letter": "C",
+     "text": "Moaning is fine as long as it is true."
+    },
+    {
+     "letter": "D",
+     "text": "Raising problems is for managers only."
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 11,
+   "question": "A colleague is walking through the yard without the PPE they need. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Walk past. It is not your business."
+    },
+    {
+     "letter": "B",
+     "text": "Mention it to a manager later in the day."
+    },
+    {
+     "letter": "C",
+     "text": "Tell other colleagues about it."
+    },
+    {
+     "letter": "D",
+     "text": "Tell them calmly and directly, there and then. If they refuse or repeat it, escalate it."
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 12,
+   "question": "A supplier offers you a gift worth about £60. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Accept it and say nothing."
+    },
+    {
+     "letter": "B",
+     "text": "Disclose it to the Managing Director."
+    },
+    {
+     "letter": "C",
+     "text": "Accept it if it is Christmas."
+    },
+    {
+     "letter": "D",
+     "text": "Ask them to send it to your home address."
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  }
+ ]
+}

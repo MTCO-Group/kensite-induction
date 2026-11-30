@@ -1,0 +1,309 @@
+{
+ "section": "The IMS",
+ "version": "1.0",
+ "passMark": 10,
+ "questions": [
+  {
+   "number": 1,
+   "question": "What does IMS stand for?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Internal Monitoring Service"
+    },
+    {
+     "letter": "B",
+     "text": "Integrated Management System"
+    },
+    {
+     "letter": "C",
+     "text": "Incident Management Standard"
+    },
+    {
+     "letter": "D",
+     "text": "Induction and Mentoring Scheme"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 2,
+   "question": "Which is the best description of the IMS?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Paperwork kept for the auditor"
+    },
+    {
+     "letter": "B",
+     "text": "The health and safety folder"
+    },
+    {
+     "letter": "C",
+     "text": "The Kensite Way of doing things: how we do everything in the business"
+    },
+    {
+     "letter": "D",
+     "text": "A training course for managers"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "What is the difference between a policy and an SOP?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "A policy is for managers and an SOP is for the yard"
+    },
+    {
+     "letter": "B",
+     "text": "There is no difference"
+    },
+    {
+     "letter": "C",
+     "text": "A policy is optional and an SOP is not"
+    },
+    {
+     "letter": "D",
+     "text": "A policy says what the rule is. An SOP says how to do the job"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 4,
+   "question": "You need to know how to do a job and Cora is not working. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Look in the IMS folder on SharePoint, or ask your Line Manager"
+    },
+    {
+     "letter": "B",
+     "text": "Wait until Cora is back"
+    },
+    {
+     "letter": "C",
+     "text": "Do it the way you did it in your last job"
+    },
+    {
+     "letter": "D",
+     "text": "Skip the job"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 5,
+   "question": "You find a printed procedure on a desk. It looks old. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Use it, a procedure is a procedure"
+    },
+    {
+     "letter": "B",
+     "text": "Open the current version from SharePoint or Breathe"
+    },
+    {
+     "letter": "C",
+     "text": "Photocopy it for the team"
+    },
+    {
+     "letter": "D",
+     "text": "Save it to your computer for next time"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 6,
+   "question": "Where can you see every current policy on your own account?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "On the Kensite website"
+    },
+    {
+     "letter": "B",
+     "text": "In your email"
+    },
+    {
+     "letter": "C",
+     "text": "On Breathe"
+    },
+    {
+     "letter": "D",
+     "text": "On the notice board only"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 7,
+   "question": "You are following an SOP and realise a step is wrong. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Ignore the SOP from now on"
+    },
+    {
+     "letter": "B",
+     "text": "Follow it anyway and say nothing"
+    },
+    {
+     "letter": "C",
+     "text": "Change the document yourself"
+    },
+    {
+     "letter": "D",
+     "text": "Say so, to your Line Manager or Cora, so it gets fixed"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "Which is true about toolbox talks?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Going to them and signing the register is part of the job"
+    },
+    {
+     "letter": "B",
+     "text": "They are optional"
+    },
+    {
+     "letter": "C",
+     "text": "They are only for new starters"
+    },
+    {
+     "letter": "D",
+     "text": "They are only for the yard team"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 9,
+   "question": "What is an environmental aspect?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "A type of risk assessment"
+    },
+    {
+     "letter": "B",
+     "text": "A way our work can affect the environment, such as waste or fuel"
+    },
+    {
+     "letter": "C",
+     "text": "The weather forecast for the yard"
+    },
+    {
+     "letter": "D",
+     "text": "A customer's site rules"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 10,
+   "question": "What is the Master IMS Register?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "A list of everyone's training"
+    },
+    {
+     "letter": "B",
+     "text": "The accident book"
+    },
+    {
+     "letter": "C",
+     "text": "The index of every live document, with its version and owner"
+    },
+    {
+     "letter": "D",
+     "text": "The list of customers"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 11,
+   "question": "Ask Cora: after an accident, how soon must CCTV and dashcam footage be saved?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Within 48 hours"
+    },
+    {
+     "letter": "B",
+     "text": "Within 7 days"
+    },
+    {
+     "letter": "C",
+     "text": "Within 14 days"
+    },
+    {
+     "letter": "D",
+     "text": "Only if the insurer asks for it"
+    }
+   ],
+   "answer": [
+    "A"
+   ],
+   "askCora": true
+  },
+  {
+   "number": 12,
+   "question": "Ask Cora: how quickly must a serious accident be phoned through to the Managing Director?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "By the end of the week"
+    },
+    {
+     "letter": "B",
+     "text": "Within 24 hours"
+    },
+    {
+     "letter": "C",
+     "text": "By the end of the shift"
+    },
+    {
+     "letter": "D",
+     "text": "Within the hour"
+    }
+   ],
+   "answer": [
+    "D"
+   ],
+   "askCora": true
+  }
+ ]
+}

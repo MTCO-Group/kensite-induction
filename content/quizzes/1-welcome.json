@@ -1,0 +1,307 @@
+{
+ "section": "Welcome to Kensite",
+ "version": "1.0",
+ "passMark": 10,
+ "questions": [
+  {
+   "number": 1,
+   "question": "Which line best sums up what Kensite does?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "We rent cabins at the lowest price"
+    },
+    {
+     "letter": "B",
+     "text": "We don't rent cabins. We look after people"
+    },
+    {
+     "letter": "C",
+     "text": "We build offices for construction sites"
+    },
+    {
+     "letter": "D",
+     "text": "We sell welfare units across the North West"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 2,
+   "question": "When was Kensite established?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "1978"
+    },
+    {
+     "letter": "B",
+     "text": "1988"
+    },
+    {
+     "letter": "C",
+     "text": "2019"
+    },
+    {
+     "letter": "D",
+     "text": "2024"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "What happened in 2019?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Kensite won its first ISO standard"
+    },
+    {
+     "letter": "B",
+     "text": "Kensite opened its second depot"
+    },
+    {
+     "letter": "C",
+     "text": "The Ainscough family acquired Kensite"
+    },
+    {
+     "letter": "D",
+     "text": "The five values were introduced"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 4,
+   "question": "Kensite holds three ISO standards. What do they cover?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Quality, the environment, and health and safety"
+    },
+    {
+     "letter": "B",
+     "text": "Finance, sales and marketing"
+    },
+    {
+     "letter": "C",
+     "text": "Transport, haulage and servicing"
+    },
+    {
+     "letter": "D",
+     "text": "Recruitment, training and payroll"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 5,
+   "question": "What is Kensite's vision for 2036?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "To be a £12m business"
+    },
+    {
+     "letter": "B",
+     "text": "To have one depot in Atherton"
+    },
+    {
+     "letter": "C",
+     "text": "To be the cheapest hire company in the UK"
+    },
+    {
+     "letter": "D",
+     "text": "To be a £50m business with a network of depots"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 6,
+   "question": "What is the target for June 2029?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "£6.2m"
+    },
+    {
+     "letter": "B",
+     "text": "£12m"
+    },
+    {
+     "letter": "C",
+     "text": "£25m"
+    },
+    {
+     "letter": "D",
+     "text": "£50m"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 7,
+   "question": "What does AES do for Kensite?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Payroll and pensions"
+    },
+    {
+     "letter": "B",
+     "text": "Health and safety advice"
+    },
+    {
+     "letter": "C",
+     "text": "In-group transport and servicing"
+    },
+    {
+     "letter": "D",
+     "text": "Marketing and the website"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "Why does it matter that transport and servicing sit inside the group?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "We control the standard and who gets prioritised"
+    },
+    {
+     "letter": "B",
+     "text": "It means customers pay less"
+    },
+    {
+     "letter": "C",
+     "text": "It means drivers do not need training"
+    },
+    {
+     "letter": "D",
+     "text": "It means Kensite does not need a yard"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 9,
+   "question": "Which of these is shared across MTCO Group?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The hire desk"
+    },
+    {
+     "letter": "B",
+     "text": "The yard and workshop"
+    },
+    {
+     "letter": "C",
+     "text": "Each company's customers"
+    },
+    {
+     "letter": "D",
+     "text": "Finance, AI and systems, health and safety, HR and marketing"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 10,
+   "question": "You are about to start your induction and realise one item on your pre-start checklist is not done. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Carry on and mention it at your week 4 review"
+    },
+    {
+     "letter": "B",
+     "text": "Leave it, someone will chase you"
+    },
+    {
+     "letter": "C",
+     "text": "Tell your Line Manager now"
+    },
+    {
+     "letter": "D",
+     "text": "Wait until you are asked"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 11,
+   "question": "When is right to work checked?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "At the end of probation"
+    },
+    {
+     "letter": "B",
+     "text": "Before any work is done"
+    },
+    {
+     "letter": "C",
+     "text": "Within the first month"
+    },
+    {
+     "letter": "D",
+     "text": "Only if a customer asks"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 12,
+   "question": "After the seven sections, who walks you round the site to show you the fire points, first aid and your work area?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Cora"
+    },
+    {
+     "letter": "B",
+     "text": "The Managing Director"
+    },
+    {
+     "letter": "C",
+     "text": "HR Admin"
+    },
+    {
+     "letter": "D",
+     "text": "Your Line Manager"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  }
+ ]
+}

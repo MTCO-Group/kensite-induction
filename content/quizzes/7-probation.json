@@ -1,0 +1,307 @@
+{
+ "section": "Your Probation",
+ "version": "1.0",
+ "passMark": 10,
+ "questions": [
+  {
+   "number": 1,
+   "question": "How long is probation, and how is it organised?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Six weeks, in one stage"
+    },
+    {
+     "letter": "B",
+     "text": "Twenty weeks, in five stages"
+    },
+    {
+     "letter": "C",
+     "text": "Twelve weeks, in three stages"
+    },
+    {
+     "letter": "D",
+     "text": "One year, with a review at the end"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 2,
+   "question": "In which weeks are your reviews?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Weeks 1, 2, 3 and 4"
+    },
+    {
+     "letter": "B",
+     "text": "Weeks 6 and 12 only"
+    },
+    {
+     "letter": "C",
+     "text": "Weeks 4, 8, 12, 16 and 20"
+    },
+    {
+     "letter": "D",
+     "text": "Week 20 only"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "When does your weekly number start being recorded?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Week 5"
+    },
+    {
+     "letter": "B",
+     "text": "Day one"
+    },
+    {
+     "letter": "C",
+     "text": "Week 12"
+    },
+    {
+     "letter": "D",
+     "text": "After probation"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 4,
+   "question": "Who leads your week 4 review?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The Managing Director"
+    },
+    {
+     "letter": "B",
+     "text": "HR Admin"
+    },
+    {
+     "letter": "C",
+     "text": "Your Line Manager alone"
+    },
+    {
+     "letter": "D",
+     "text": "You do. You score yourself against your job description"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 5,
+   "question": "What is the target for your weekly number in week 8?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "50%"
+    },
+    {
+     "letter": "B",
+     "text": "80%"
+    },
+    {
+     "letter": "C",
+     "text": "100%"
+    },
+    {
+     "letter": "D",
+     "text": "There is no target yet"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 6,
+   "question": "From which week are you expected to be at 100%?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Week 5"
+    },
+    {
+     "letter": "B",
+     "text": "Week 7"
+    },
+    {
+     "letter": "C",
+     "text": "Week 11"
+    },
+    {
+     "letter": "D",
+     "text": "Week 20"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 7,
+   "question": "At your week 12 review you are not yet at standard. What happens?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "An improvement notice for weeks 12 to 16, with a clear plan and weekly support"
+    },
+    {
+     "letter": "B",
+     "text": "Your employment ends that day"
+    },
+    {
+     "letter": "C",
+     "text": "Nothing, it is reviewed again at week 20"
+    },
+    {
+     "letter": "D",
+     "text": "Your probation starts again from week 1"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "Can an improvement notice run on past week 16?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Yes, for as long as it takes"
+    },
+    {
+     "letter": "B",
+     "text": "Yes, until week 20"
+    },
+    {
+     "letter": "C",
+     "text": "Yes, if your Line Manager agrees"
+    },
+    {
+     "letter": "D",
+     "text": "No"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 9,
+   "question": "Is not meeting the standard an automatic dismissal?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Yes, always"
+    },
+    {
+     "letter": "B",
+     "text": "No. It goes to the Managing Director, who decides under PO06"
+    },
+    {
+     "letter": "C",
+     "text": "Yes, after two warnings"
+    },
+    {
+     "letter": "D",
+     "text": "Only for yard roles"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 10,
+   "question": "Something outside work is starting to affect how you are doing. What does the induction ask you to do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Keep it to yourself"
+    },
+    {
+     "letter": "B",
+     "text": "Explain it at your final review"
+    },
+    {
+     "letter": "C",
+     "text": "Say so early, so it can be worked through together"
+    },
+    {
+     "letter": "D",
+     "text": "Take time off without saying why"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 11,
+   "question": "A Yes on all three of which is the standard for holding any role at Kensite?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Gets it, Wants it, Able to do it"
+    },
+    {
+     "letter": "B",
+     "text": "On time, on budget, on site"
+    },
+    {
+     "letter": "C",
+     "text": "Stop, Safe, Tell"
+    },
+    {
+     "letter": "D",
+     "text": "Quality, environment, safety"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 12,
+   "question": "From when are attendance and timekeeping part of the standard?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "From week 5"
+    },
+    {
+     "letter": "B",
+     "text": "From week 12"
+    },
+    {
+     "letter": "C",
+     "text": "Once probation is passed"
+    },
+    {
+     "letter": "D",
+     "text": "From day one"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  }
+ ]
+}

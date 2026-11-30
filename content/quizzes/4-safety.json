@@ -1,0 +1,307 @@
+{
+ "section": "Safety Essentials",
+ "version": "1.0",
+ "passMark": 10,
+ "questions": [
+  {
+   "number": 1,
+   "question": "You are in the yard and a strap snaps on a unit being lifted. Nobody is hurt. What is the first route to report it?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Mention it at the next H&S Committee meeting"
+    },
+    {
+     "letter": "B",
+     "text": "Scan the QR code and log it"
+    },
+    {
+     "letter": "C",
+     "text": "Email the Managing Director"
+    },
+    {
+     "letter": "D",
+     "text": "Nothing, because nobody was hurt"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 2,
+   "question": "What are the Kensite Four, in order?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Stop, Safe, Tell, Log"
+    },
+    {
+     "letter": "B",
+     "text": "Tell, Stop, Log, Safe"
+    },
+    {
+     "letter": "C",
+     "text": "Log, Tell, Stop, Safe"
+    },
+    {
+     "letter": "D",
+     "text": "Safe, Log, Stop, Tell"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "You think a job is unsafe. Whose permission do you need to stop?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Your Line Manager's"
+    },
+    {
+     "letter": "B",
+     "text": "The Operations Manager's"
+    },
+    {
+     "letter": "C",
+     "text": "The customer's"
+    },
+    {
+     "letter": "D",
+     "text": "Nobody's. You have the right to stop"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 4,
+   "question": "You need to get from the gate to the far end of the yard on foot. Which way do you go?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Straight across the yard, it is quicker"
+    },
+    {
+     "letter": "B",
+     "text": "Through the vehicle gate"
+    },
+    {
+     "letter": "C",
+     "text": "Out through the turnstile and down the road"
+    },
+    {
+     "letter": "D",
+     "text": "Behind the stacked units"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 5,
+   "question": "When do you wear your bump hat in the yard?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Only when lifting is going on"
+    },
+    {
+     "letter": "B",
+     "text": "At all times"
+    },
+    {
+     "letter": "C",
+     "text": "Only when a manager is about"
+    },
+    {
+     "letter": "D",
+     "text": "Only in the workshop"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 6,
+   "question": "You hold a forklift certificate from your last job. Can you drive a Kensite forklift on day one?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Only once your Line Manager has confirmed you are authorised"
+    },
+    {
+     "letter": "B",
+     "text": "Yes, a certificate is enough"
+    },
+    {
+     "letter": "C",
+     "text": "Yes, if the yard is quiet"
+    },
+    {
+     "letter": "D",
+     "text": "Yes, as long as someone watches"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 7,
+   "question": "A colleague cuts their hand. It needs a plaster and nothing more. When is form HS10 completed?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "It is not needed for a minor injury"
+    },
+    {
+     "letter": "B",
+     "text": "At the end of the month"
+    },
+    {
+     "letter": "C",
+     "text": "Within a week"
+    },
+    {
+     "letter": "D",
+     "text": "The same day, however minor the injury"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "You have an idea that would save the yard time. Where does it go first?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "The QR code"
+    },
+    {
+     "letter": "B",
+     "text": "Form HS10"
+    },
+    {
+     "letter": "C",
+     "text": "Cora, on Teams"
+    },
+    {
+     "letter": "D",
+     "text": "Nowhere, it is not your job"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  },
+  {
+   "number": 9,
+   "question": "The fire alarm sounds. Your phone and coat are at your desk on the other side of the building. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Go back for them quickly"
+    },
+    {
+     "letter": "B",
+     "text": "Leave by the nearest exit and go to the assembly point"
+    },
+    {
+     "letter": "C",
+     "text": "Wait to see if it is a drill"
+    },
+    {
+     "letter": "D",
+     "text": "Finish what you are doing first"
+    }
+   ],
+   "answer": [
+    "B"
+   ]
+  },
+  {
+   "number": 10,
+   "question": "Who can go to the H&S Committee meeting?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Every member of staff. There is a standing invitation"
+    },
+    {
+     "letter": "B",
+     "text": "Managers only"
+    },
+    {
+     "letter": "C",
+     "text": "Committee members only"
+    },
+    {
+     "letter": "D",
+     "text": "Only people who have had an accident"
+    }
+   ],
+   "answer": [
+    "A"
+   ]
+  },
+  {
+   "number": 11,
+   "question": "Your doctor gives you a new medication that may make you drowsy. What do you do?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Nothing, it is private"
+    },
+    {
+     "letter": "B",
+     "text": "Wait and see how you feel"
+    },
+    {
+     "letter": "C",
+     "text": "Mention it at your next review"
+    },
+    {
+     "letter": "D",
+     "text": "Tell your Line Manager before you start work"
+    }
+   ],
+   "answer": [
+    "D"
+   ]
+  },
+  {
+   "number": 12,
+   "question": "You have an accident while working on a customer's site. Who do you tell?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "Nobody until you are back at the depot"
+    },
+    {
+     "letter": "B",
+     "text": "The customer's site supervisor only"
+    },
+    {
+     "letter": "C",
+     "text": "The site supervisor and the Transport Manager"
+    },
+    {
+     "letter": "D",
+     "text": "The hire desk"
+    }
+   ],
+   "answer": [
+    "C"
+   ]
+  }
+ ]
+}

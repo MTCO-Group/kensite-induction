@@ -6,13 +6,13 @@
   },
 
   "sections": [
-    { "id": "1-welcome", "slides": "slides/1-welcome.json", "quiz": "quizzes/1-welcome.json" },
-    { "id": "2-kensite-way", "slides": "slides/2-kensite-way.json", "quiz": "quizzes/2-kensite-way.json" },
-    { "id": "3-ims", "slides": "slides/3-ims.json", "quiz": "quizzes/3-ims.json", "coraPractical": true },
-    { "id": "4-safety", "slides": "slides/4-safety.json", "quiz": "quizzes/4-safety.json" },
-    { "id": "5-house-rules", "slides": "slides/5-house-rules.json", "quiz": "quizzes/5-house-rules.json" },
-    { "id": "6-pay-and-benefits", "slides": "slides/6-pay-and-benefits.json", "quiz": "quizzes/6-pay-and-benefits.json" },
-    { "id": "7-probation", "slides": "slides/7-probation.json", "quiz": "quizzes/7-probation.json" }
+    { "id": "1-welcome", "minutes": 15, "slides": "slides/1-welcome.json", "quiz": "quizzes/1-welcome.json" },
+    { "id": "2-kensite-way", "minutes": 30, "slides": "slides/2-kensite-way.json", "quiz": "quizzes/2-kensite-way.json" },
+    { "id": "3-ims", "minutes": 35, "slides": "slides/3-ims.json", "quiz": "quizzes/3-ims.json", "coraPractical": true },
+    { "id": "4-safety", "minutes": 20, "slides": "slides/4-safety.json", "quiz": "quizzes/4-safety.json" },
+    { "id": "5-house-rules", "minutes": 15, "slides": "slides/5-house-rules.json", "quiz": "quizzes/5-house-rules.json" },
+    { "id": "6-pay-and-benefits", "minutes": 15, "slides": "slides/6-pay-and-benefits.json", "quiz": "quizzes/6-pay-and-benefits.json" },
+    { "id": "7-probation", "minutes": 15, "slides": "slides/7-probation.json", "quiz": "quizzes/7-probation.json" }
   ],
 
   "text": {
@@ -23,6 +23,11 @@
       "findCoraTitle": "How to find Cora",
       "findCora": "Open Teams, search for Cora, and send her a message.",
       "backToSections": "Back to all sections",
+      "timeMinutes": "{m} minutes",
+      "timeOneHour": "1 hour",
+      "timeHours": "{h} hours",
+      "timeOneHourMinutes": "1 hour {m} minutes",
+      "timeHoursMinutes": "{h} hours {m} minutes",
       "passMarkLabel": "80%",
       "loadError": "Sorry, the induction did not load. Please refresh the page. If it keeps happening, tell your Line Manager.",
       "storageWarning": "This browser is not saving your progress. Private or incognito browsing can stop it. Please open the link in a normal browser window."
@@ -53,6 +58,9 @@
       "intro": "Seven sections. A short quiz after each one, with 80% to pass. Go at your own pace and pick up where you left off, on this device.",
       "progressLabel": "Your progress",
       "progressCount": "{done} of {total}",
+      "totalTime": "About {time} in all, including the quizzes. You do not have to do it in one go.",
+      "sectionTime": "About {minutes} minutes",
+      "sectionProgress": "{percent}% of this section done",
       "passedLine": "Passed {score} of {total}",
       "slideLine": "Slide {n} of {total}",
       "quizReadyLine": "Slides done. Quiz next",
@@ -78,6 +86,8 @@
 
     "slides": {
       "progress": "Slide {n} of {total}",
+      "sectionLabel": "Section {n} of {total}: {section}",
+      "timeNote": "About {minutes} minutes, including the quiz",
       "back": "Back",
       "next": "Next",
       "quizOpensAfter": "The quiz opens after slide {total}",

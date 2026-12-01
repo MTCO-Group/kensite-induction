@@ -7,7 +7,7 @@
 
   "sections": [
     { "id": "1-welcome", "minutes": 15, "slides": "slides/1-welcome.json", "quiz": "quizzes/1-welcome.json" },
-    { "id": "2-kensite-way", "minutes": 30, "slides": "slides/2-kensite-way.json", "quiz": "quizzes/2-kensite-way.json" },
+    { "id": "2-kensite-way", "minutes": 60, "slides": "slides/2-kensite-way.json", "quiz": "quizzes/2-kensite-way.json" },
     { "id": "3-ims", "minutes": 35, "slides": "slides/3-ims.json", "quiz": "quizzes/3-ims.json", "coraPractical": true },
     { "id": "4-safety", "minutes": 20, "slides": "slides/4-safety.json", "quiz": "quizzes/4-safety.json" },
     { "id": "5-house-rules", "minutes": 15, "slides": "slides/5-house-rules.json", "quiz": "quizzes/5-house-rules.json" },
@@ -58,7 +58,7 @@
       "intro": "Seven sections. A short quiz after each one, with 80% to pass. Go at your own pace and pick up where you left off, on this device.",
       "progressLabel": "Your progress",
       "progressCount": "{done} of {total}",
-      "totalTime": "About {time} in all, including the quizzes. You do not have to do it in one go.",
+      "totalTime": "About {time} in all, including the quizzes.",
       "sectionTime": "About {minutes} minutes",
       "sectionProgress": "{percent}% of this section done",
       "passedLine": "Passed {score} of {total}",

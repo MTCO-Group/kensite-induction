@@ -149,6 +149,20 @@ h1 { margin: 6px 0 8px; font-size: clamp(30px, 5vw, 44px); font-weight: 800; lin
   .section-row .go { min-width: 0; flex: 1 1 100%; }
   .section-row .go .btn { width: 100%; }
 }
+.section-row .time { font-size: 14px; color: #5d5f66; }
+.section-row .time::before { content: "\23F1"; margin-right: 6px; }
+.mini-progress { display: flex; align-items: center; gap: 10px; margin-top: 8px; max-width: 360px; }
+.mini-progress .bar { height: 8px; }
+.mini-progress span { font-size: 13px; font-weight: 600; white-space: nowrap; }
+.time-total { margin: 10px 0 0; font-size: 16px; font-weight: 600; }
+
+/* Slide progress */
+.slide-progress { display: flex; flex-direction: column; gap: 8px; }
+.slide-progress-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; font-size: 15px; font-weight: 600; }
+.slide-progress-top .sec { color: var(--green); font-weight: 800; }
+.slide-progress .bar { flex: none; width: 100%; }
+.slide-time { font-size: 15px; }
+
 .help-banner { display: flex; flex-wrap: wrap; gap: 16px 20px; align-items: center; justify-content: space-between; }
 .help-banner > div { flex: 1 1 380px; min-width: 0; }
 

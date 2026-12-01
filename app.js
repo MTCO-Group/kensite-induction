@@ -41,6 +41,22 @@
     return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
   }
   function percent(score, total) { return Math.round((score / total) * 100); }
+  function fmtTime(mins) {
+    var h = Math.floor(mins / 60), m = mins % 60;
+    if (!h) return t('general.timeMinutes', { m: m });
+    if (!m) return h === 1 ? t('general.timeOneHour') : t('general.timeHours', { h: h });
+    return h === 1 ? t('general.timeOneHourMinutes', { m: m }) : t('general.timeHoursMinutes', { h: h, m: m });
+  }
+  /* How far through a section someone is: slides seen, the Cora practical, and quiz questions answered. */
+  function sectionPercent(s) {
+    var p = state.sections[s.id] || {};
+    if (p.passed) return 100;
+    var n = s.slides.length, q = s.quiz.questions.length;
+    var total = n + (s.coraPractical ? 1 : 0) + q;
+    var done = (p.slidesDone ? n : Math.max((p.lastSlide || 0) - 1, 0)) +
+      (s.coraPractical && p.coraDone ? 1 : 0) + (p.quiz ? p.quiz.i : 0);
+    return Math.round(done / total * 100);
+  }
   function go(hash) { if (location.hash === hash) render(); else location.hash = hash; }
 
   /* ---------- storage ---------- */
@@ -83,7 +99,7 @@
       cfg = c; T = c.text;
       return Promise.all(c.sections.map(function (s, i) {
         return Promise.all([getJSON(s.slides), getJSON(s.quiz)]).then(function (r) {
-          return { id: s.id, index: i, title: r[0].section, slides: r[0].slides, quiz: r[1], coraPractical: !!s.coraPractical };
+          return { id: s.id, index: i, title: r[0].section, slides: r[0].slides, quiz: r[1], coraPractical: !!s.coraPractical, minutes: s.minutes || 0 };
         });
       }));
     }).then(function (list) {
@@ -211,9 +227,16 @@
       numCls = 'current';
       goHtml = '<a class="btn small" href="' + target + '">' + te(started ? 'home.continue' : 'home.start') + '</a>';
     }
+    var pc = sectionPercent(s);
+    var barHtml = unlocked && started && !passed
+      ? '<div class="mini-progress"><div class="bar" role="progressbar" aria-label="' + te('home.sectionProgress', { percent: pc }) + '" aria-valuemin="0" aria-valuemax="100" aria-valuenow="' + pc + '"><div style="width:' + pc + '%"></div></div>' +
+        '<span>' + te('home.sectionProgress', { percent: pc }) + '</span></div>'
+      : '';
     return '<li class="panel section-row' + (unlocked ? '' : ' locked') + '">' +
       '<div class="num ' + numCls + '" aria-hidden="true">' + (s.index + 1) + '</div>' +
-      '<div class="info"><div class="name">' + esc(s.title) + '</div><div class="line">' + esc(line) + '</div></div>' +
+      '<div class="info"><div class="name">' + esc(s.title) + '</div><div class="line">' + esc(line) + '</div>' +
+        (s.minutes && !passed ? '<div class="line time">' + te('home.sectionTime', { minutes: s.minutes }) + '</div>' : '') +
+        barHtml + '</div>' +
       '<div class="tag ' + tagCls + '">' + esc(tag) + '</div>' +
       '<div class="go">' + goHtml + '</div></li>';
   }
@@ -226,8 +249,10 @@
   function viewHome() {
     document.title = t('general.appName');
     var done = passedCount(), total = sections.length;
+    var totalMins = sections.reduce(function (a, s) { return a + (s.minutes || 0); }, 0);
     return '<div class="page wide">' +
-      '<div class="home-head"><div><p class="eyebrow">' + te('home.eyebrow') + '</p><h1>' + te('home.title') + '</h1><p class="intro">' + te('home.intro') + '</p></div>' +
+      '<div class="home-head"><div><p class="eyebrow">' + te('home.eyebrow') + '</p><h1>' + te('home.title') + '</h1><p class="intro">' + te('home.intro') + '</p>' +
+        (totalMins ? '<p class="time-total">' + te('home.totalTime', { time: fmtTime(totalMins) }) + '</p>' : '') + '</div>' +
         '<div class="panel progress-card"><div class="small-print"><strong>' + te('home.progressLabel') + '</strong></div>' +
         '<div class="count">' + te('home.progressCount', { done: done, total: total }) + '</div>' +
         '<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="' + total + '" aria-valuenow="' + done + '"><div style="width:' + Math.round(done / total * 100) + '%"></div></div></div></div>' +
@@ -263,9 +288,13 @@
     };
 
     return '<div class="page wide">' +
-      '<div class="progress-row"><a href="#/home">' + te('general.backToSections') + '</a>' +
-        '<div class="progress"><div class="bar" aria-hidden="true"><div style="width:' + Math.round(n / total * 100) + '%"></div></div>' +
-        '<div class="label">' + te('slides.progress', { n: n, total: total }) + '</div></div></div>' +
+      '<a href="#/home">' + te('general.backToSections') + '</a>' +
+      '<div class="slide-progress">' +
+        '<div class="slide-progress-top"><span class="sec">' + te('slides.sectionLabel', { n: s.index + 1, total: sections.length, section: s.title }) + '</span>' +
+        '<span class="count">' + te('slides.progress', { n: n, total: total }) + '</span></div>' +
+        '<div class="bar thick" role="progressbar" aria-label="' + te('slides.progress', { n: n, total: total }) + '" aria-valuemin="1" aria-valuemax="' + total + '" aria-valuenow="' + n + '"><div style="width:' + Math.round(n / total * 100) + '%"></div></div>' +
+        (n === 1 && !passed && s.minutes ? '<div class="slide-time">' + te('slides.timeNote', { minutes: s.minutes }) + '</div>' : '') +
+      '</div>' +
       '<article class="slide ' + esc(slide.look || 'plain') + '" aria-label="' + te('slides.progress', { n: n, total: total }) + '">' +
         renderBlocks(slide.blocks, { h1: true }) + '</article>' +
       '<div class="actions">' +

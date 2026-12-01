@@ -58,7 +58,7 @@
       "intro": "Seven sections. A short quiz after each one, with 80% to pass. Go at your own pace and pick up where you left off, on this device.",
       "progressLabel": "Your progress",
       "progressCount": "{done} of {total}",
-      "totalTime": "About {time} in all, including the quizzes.",
+      "totalTime": "This will take approximately 3 hours to complete.",
       "sectionTime": "About {minutes} minutes",
       "sectionProgress": "{percent}% of this section done",
       "passedLine": "Passed {score} of {total}",

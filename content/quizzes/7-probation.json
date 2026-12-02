@@ -55,11 +55,11 @@
   },
   {
    "number": 3,
-   "question": "When does your weekly number start being recorded?",
+   "question": "When does your weekly number start being measured?",
    "options": [
     {
      "letter": "A",
-     "text": "Week 5"
+     "text": "Week 8"
     },
     {
      "letter": "B",
@@ -113,7 +113,7 @@
     },
     {
      "letter": "B",
-     "text": "80%"
+     "text": "70%"
     },
     {
      "letter": "C",

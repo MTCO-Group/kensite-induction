@@ -85,12 +85,12 @@
             {
               "label": "Weeks 5 to 8",
               "title": "Build",
-              "text": "Your weekly number starts. The target builds up in steps."
+              "text": "You work on anything scored under 3 at your week 4 review. Your weekly number is measured from week 8."
             },
             {
               "label": "Weeks 9 to 12",
               "title": "Achieve",
-              "text": "You reach the full standard for the role."
+              "text": "Your target builds up to the full standard: 100% from week 11."
             },
             {
               "label": "Weeks 13 to 16",
@@ -132,7 +132,7 @@
             },
             {
               "title": "Your weekly number",
-              "text": "The one or two numbers your role owns. Recorded from week 5."
+              "text": "The one or two numbers your role owns. Measured from week 8."
             },
             {
               "title": "The five values",
@@ -176,7 +176,7 @@
           "cards": [
             {
               "title": "Settling In and Role Clarity",
-              "text": "You score yourself against every line of your job description, and raise anything that is unclear."
+              "text": "Your training plan is checked line by line. You and your Line Manager each score every line of your job description from 1 to 4, and anything under 3 gets an action."
             },
             {
               "title": "What you bring",
@@ -184,7 +184,7 @@
             },
             {
               "title": "What you leave with",
-              "text": "A clear picture of your weekly number: it starts in week 5, builds up in steps, and reaching it is part of passing probation."
+              "text": "A plan for weeks 5 to 8, built around anything scored under 3. Your weekly number is measured from week 8, builds up in steps, and reaching it is part of passing probation."
             }
           ]
         },
@@ -215,27 +215,22 @@
           ],
           "rows": [
             [
-              "7",
+              "Week 8",
               "70%",
               "You are learning the pace"
             ],
             [
-              "8",
+              "Week 9",
               "80%",
               "Most weeks should be close"
             ],
             [
-              "9",
+              "Week 10",
               "90%",
               "Nearly there"
             ],
             [
-              "10",
-              "95%",
-              "Small gaps only"
-            ],
-            [
-              "11 onwards",
+              "Week 11 onwards",
               "100%",
               "The full standard for the role"
             ]

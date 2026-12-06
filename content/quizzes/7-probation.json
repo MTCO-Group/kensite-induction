@@ -1,6 +1,6 @@
 {
  "section": "Your Probation",
- "version": "1.0",
+ "version": "1.1",
  "passMark": 10,
  "questions": [
   {
@@ -55,52 +55,52 @@
   },
   {
    "number": 3,
-   "question": "When does your weekly number start being measured?",
+   "question": "When is your weekly number first measured?",
    "options": [
     {
      "letter": "A",
-     "text": "Week 8"
-    },
-    {
-     "letter": "B",
      "text": "Day one"
     },
     {
+     "letter": "B",
+     "text": "Week 4"
+    },
+    {
      "letter": "C",
-     "text": "Week 12"
+     "text": "Week 8"
     },
     {
      "letter": "D",
-     "text": "After probation"
+     "text": "Week 12"
     }
    ],
    "answer": [
-    "A"
+    "C"
    ]
   },
   {
    "number": 4,
-   "question": "Who leads your week 4 review?",
+   "question": "What happens at your week 4 review?",
    "options": [
     {
      "letter": "A",
-     "text": "The Managing Director"
+     "text": "You and your Line Manager each score every line of your job description, and set the plan for weeks 5 to 8"
     },
     {
      "letter": "B",
-     "text": "HR Admin"
+     "text": "Your weekly number is checked against 100% for the first time"
     },
     {
      "letter": "C",
-     "text": "Your Line Manager alone"
+     "text": "The Managing Director scores you on the five values"
     },
     {
      "letter": "D",
-     "text": "You do. You score yourself against your job description"
+     "text": "Your role is confirmed in writing"
     }
    ],
    "answer": [
-    "D"
+    "A"
    ]
   },
   {
@@ -117,11 +117,11 @@
     },
     {
      "letter": "C",
-     "text": "100%"
+     "text": "90%"
     },
     {
      "letter": "D",
-     "text": "There is no target yet"
+     "text": "100%"
     }
    ],
    "answer": [
@@ -134,11 +134,11 @@
    "options": [
     {
      "letter": "A",
-     "text": "Week 5"
+     "text": "Week 8"
     },
     {
      "letter": "B",
-     "text": "Week 7"
+     "text": "Week 9"
     },
     {
      "letter": "C",
@@ -155,52 +155,52 @@
   },
   {
    "number": 7,
-   "question": "At your week 12 review you are not yet at standard. What happens?",
+   "question": "You do not get through a gate. What happens next?",
    "options": [
     {
      "letter": "A",
-     "text": "An improvement notice for weeks 12 to 16, with a clear plan and weekly support"
-    },
-    {
-     "letter": "B",
      "text": "Your employment ends that day"
     },
     {
-     "letter": "C",
-     "text": "Nothing, it is reviewed again at week 20"
-    },
-    {
-     "letter": "D",
-     "text": "Your probation starts again from week 1"
-    }
-   ],
-   "answer": [
-    "A"
-   ]
-  },
-  {
-   "number": 8,
-   "question": "Can an improvement notice run on past week 16?",
-   "options": [
-    {
-     "letter": "A",
-     "text": "Yes, for as long as it takes"
-    },
-    {
      "letter": "B",
-     "text": "Yes, until week 20"
+     "text": "You carry on to the next stage as normal"
     },
     {
      "letter": "C",
-     "text": "Yes, if your Line Manager agrees"
+     "text": "You start that stage again from the beginning"
     },
     {
      "letter": "D",
-     "text": "No"
+     "text": "Your Line Manager sends a Gate Decision Request to the Managing Director within two working days, and the Managing Director decides"
     }
    ],
    "answer": [
     "D"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "At your week 20 review, one of your values is marked -. What is the result?",
+   "options": [
+    {
+     "letter": "A",
+     "text": "A Pass, as long as the other four values are + or ++"
+    },
+    {
+     "letter": "B",
+     "text": "A Fail. At week 20 the full standard in PO22 applies"
+    },
+    {
+     "letter": "C",
+     "text": "Probation is extended automatically"
+    },
+    {
+     "letter": "D",
+     "text": "Nothing yet. It is looked at again at your first annual review"
+    }
+   ],
+   "answer": [
+    "B"
    ]
   },
   {

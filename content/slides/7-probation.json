@@ -80,33 +80,33 @@
             {
               "label": "Weeks 1 to 4",
               "title": "Learn",
-              "text": "Induction, your training plan and getting to know the role."
+              "text": "Induction and your training plan. Each line is taught, then you score how confident you feel and sign it."
             },
             {
               "label": "Weeks 5 to 8",
               "title": "Build",
-              "text": "You work on anything scored under 3 at your week 4 review. Your weekly number is measured from week 8."
+              "text": "Training on anything scored under 3. Your weekly number is measured for the first time in week 8."
             },
             {
               "label": "Weeks 9 to 12",
               "title": "Achieve",
-              "text": "Your target builds up to the full standard: 100% from week 11."
+              "text": "Your weekly number builds to 100%. Your first values review."
             },
             {
               "label": "Weeks 13 to 16",
               "title": "Perform",
-              "text": "You hold the standard, week after week."
+              "text": "You hold 100%, week after week."
             },
             {
-              "label": "Week 20",
-              "title": "Final gate",
-              "text": "Your final review, where your role is confirmed."
+              "label": "Weeks 17 to 20",
+              "title": "Confirm",
+              "text": "Your final review. Your role is confirmed in writing."
             }
           ]
         },
         {
           "type": "highlight",
-          "text": "There is a review at the end of every stage: weeks 4, 8, 12, 16 and 20."
+          "text": "There is a review at the end of every stage: weeks 4, 8, 12, 16 and 20. Each one is a gate to the next stage."
         }
       ]
     },
@@ -136,11 +136,11 @@
             },
             {
               "title": "The five values",
-              "text": "Scored at your reviews, with examples, by your Line Manager."
+              "text": "Scored at weeks 12 and 20, with an example for every line."
             },
             {
               "title": "Attendance and timekeeping",
-              "text": "Part of the standard from day one. It does not build up over time."
+              "text": "Part of the standard from day one. It does not build up over time. Fewer than 5 lates and fewer than 3 absences across probation. Absence is reported as PO13 sets out."
             },
             {
               "title": "Accuracy, deadlines and safety",
@@ -155,6 +155,50 @@
         {
           "type": "highlight",
           "text": "People’s jobs are the numbers, but also the full role. Both count."
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "The 1 to 4 scale"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Score",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "1",
+              "Not yet"
+            ],
+            [
+              "2",
+              "With help"
+            ],
+            [
+              "3",
+              "On my own"
+            ],
+            [
+              "4",
+              "Could show someone else"
+            ]
+          ],
+          "firstColumn": "bold"
+        },
+        {
+          "type": "highlight",
+          "text": "Used on your training plan and on your job description."
         }
       ]
     },
@@ -175,22 +219,22 @@
           "layout": "columns",
           "cards": [
             {
-              "title": "Settling In and Role Clarity",
-              "text": "Your training plan is checked line by line. You and your Line Manager each score every line of your job description from 1 to 4, and anything under 3 gets an action."
+              "title": "Your training plan",
+              "text": "Your training plan for weeks 1 to 4 is checked: is every line done?"
             },
             {
-              "title": "What you bring",
-              "text": "Honest answers. What is going well, what you are unsure of, and what you need to do the job properly."
+              "title": "Your job description",
+              "text": "You and your Line Manager each score every line from 1 to 4. You score how confident you feel. Your Line Manager scores what they see."
             },
             {
               "title": "What you leave with",
-              "text": "A plan for weeks 5 to 8, built around anything scored under 3. Your weekly number is measured from week 8, builds up in steps, and reaching it is part of passing probation."
+              "text": "Anything under 3 gets an action, and that becomes your plan for weeks 5 to 8."
             }
           ]
         },
         {
           "type": "highlight",
-          "text": "This review is led by you. Nobody expects you to know everything by week 4. They do expect you to say what you do not know."
+          "text": "Nobody expects you to know everything by week 4. You are expected to say what you do not know."
         }
       ]
     },
@@ -215,22 +259,22 @@
           ],
           "rows": [
             [
-              "Week 8",
+              "8",
               "70%",
               "You are learning the pace"
             ],
             [
-              "Week 9",
+              "9",
               "80%",
               "Most weeks should be close"
             ],
             [
-              "Week 10",
+              "10",
               "90%",
               "Nearly there"
             ],
             [
-              "Week 11 onwards",
+              "11 onwards",
               "100%",
               "The full standard for the role"
             ]
@@ -239,12 +283,243 @@
         },
         {
           "type": "highlight",
-          "text": "The number is pass or fail each week. It is how you and your Line Manager both know, without opinion, how it is going."
+          "text": "Weeks 1 to 7 are for learning the role. Nothing is measured against the number until week 8."
         },
         {
           "type": "text",
           "style": "small",
-          "text": "The build-up is the same for every new starter. Your Line Manager shows you your number on day one."
+          "text": "Your Line Manager sets your number before day one and shows it to you on day one. The build-up is the same for every new starter."
+        }
+      ]
+    },
+    {
+      "id": "week8",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "Your week 8 review"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "One direct question",
+              "text": "Do you feel competent to do the role set out in your job description?"
+            },
+            {
+              "title": "Your Line Manager’s job",
+              "text": "To get you to a yes."
+            },
+            {
+              "title": "Your part",
+              "text": "If something is still missing, say so before week 8."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gates",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "The gates: what you need at each review"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Review",
+            "What you need"
+          ],
+          "rows": [
+            [
+              "Week 4",
+              "Every line of your training plan trained, scored and signed. Mandatory training on Breathe complete. Every line of your job description scored by you and by your Line Manager."
+            ],
+            [
+              "Week 8",
+              "The plan for weeks 5 to 8 complete. You can say you feel competent to do the role. No job description line scored under 3 by your Line Manager. Weekly number at 70%."
+            ],
+            [
+              "Week 12",
+              "Weekly number at 100% in weeks 11 and 12. Values Questionnaire is a Pass."
+            ],
+            [
+              "Week 16",
+              "Weekly number at 100% in each of weeks 13 to 16. Fewer than 5 lates and fewer than 3 absences since day one."
+            ],
+            [
+              "Week 20",
+              "Weekly number at 100% in each of weeks 17 to 20. Every job description line scored 3 or 4. Values Questionnaire is a Pass. PO22 The Kensite Way followed. Lateness and absence limits kept."
+            ]
+          ],
+          "firstColumn": "bold"
+        },
+        {
+          "type": "highlight",
+          "text": "Each gate also checks that Kensite delivered what it promised you for that stage."
+        }
+      ]
+    },
+    {
+      "id": "values",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "Your values review: weeks 12 and 20"
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "You mark yourself on each of the five values first. Your Line Manager then completes the Values Questionnaire: these 15 lines, each answered Most of the time, More often than not, Sometimes, or Rarely or not demonstrated, with an example for every line."
+        },
+        {
+          "type": "cards",
+          "layout": "grid",
+          "cards": [
+            {
+              "title": "Above the Line",
+              "points": [
+                "Owns their mistakes and puts them right, without blaming others",
+                "Raises problems early, not after the event",
+                "Gives results, not reasons"
+              ]
+            },
+            {
+              "title": "Can Do",
+              "points": [
+                "Finds a way to get the job done when something is difficult",
+                "Takes on new tasks and changes willingly",
+                "Gets on with the job without needing to be pushed"
+              ]
+            },
+            {
+              "title": "Good to Deal With",
+              "points": [
+                "Polite and professional with customers, suppliers and colleagues",
+                "Works well with the rest of the team",
+                "Replies, turns up and does what they said they would"
+              ]
+            },
+            {
+              "title": "Finished Properly, at Pace",
+              "points": [
+                "Finishes tasks without being chased",
+                "Work is complete and accurate first time",
+                "Meets deadlines"
+              ]
+            },
+            {
+              "title": "1% Better Every Day",
+              "points": [
+                "Suggests better ways of doing things",
+                "Logs improvements with Cora and near misses with the QR codes",
+                "Takes feedback on board and acts on it"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marks",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "How the values are marked"
+        },
+        {
+          "type": "table",
+          "header": [
+            "Mark",
+            "What it means"
+          ],
+          "rows": [
+            [
+              "++",
+              "Lives it most of the time"
+            ],
+            [
+              "+",
+              "Reliably lives it"
+            ],
+            [
+              "+/-",
+              "Sometimes"
+            ],
+            [
+              "-",
+              "Does not live it most of the time"
+            ]
+          ],
+          "firstColumn": "bold"
+        },
+        {
+          "type": "highlight",
+          "text": "Each value gets a mark, as PO22 The Kensite Way sets out. Your Line Manager also answers Yes or No to Gets it, Wants it and Able to do it."
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "look": "plain",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "What the values result means"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Week 12",
+              "points": [
+                "A Pass unless two or more values are marked -, or Wants it is a No",
+                "A +/- is something to work on with coaching",
+                "One - needs fixing",
+                "A No on Gets it or Able to do it at this stage means more training"
+              ]
+            },
+            {
+              "title": "Week 20",
+              "points": [
+                "The full standard in PO22 applies",
+                "Any value marked - is a Fail",
+                "Two or more marked +/- is a Fail",
+                "A No on Gets it, Wants it or Able to do it is a Fail"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "“Not demonstrated” counts. For example, if nothing has been logged with Cora since induction, that line scores as not demonstrated. The simplest way to do well is to do these things where they can be seen."
         }
       ]
     },
@@ -258,41 +533,82 @@
         },
         {
           "type": "heading",
-          "text": "If you are not at standard"
+          "text": "Every review is a gate"
         },
         {
           "type": "steps",
           "steps": [
             {
-              "label": "Week 12",
-              "title": "Told plainly",
-              "text": "Your review says where the gaps are, with examples."
+              "label": "Through",
+              "title": "Every line met",
+              "text": "Every line of that gate is met. You carry on to the next stage."
             },
             {
-              "label": "Weeks 12 to 16",
-              "title": "Improvement notice",
-              "text": "A clear plan, weekly support and a fair chance to close the gaps."
+              "label": "Not through",
+              "title": "Gate Decision Request",
+              "text": "Your Line Manager sends a Gate Decision Request to the Managing Director within two working days of the review."
             },
             {
-              "label": "Week 16",
-              "title": "Decision point",
-              "text": "An improvement notice does not run on past week 16."
+              "label": "The decision",
+              "title": "Managing Director",
+              "text": "The Managing Director decides whether you carry on to the next gate on a clear plan, or whether employment ends. You are told in writing what was not met."
             },
             {
-              "label": "Week 20",
-              "title": "Final gate",
-              "text": "Your role is confirmed in writing. If the standard has still not been met, employment ends."
+              "label": "Week 20 only",
+              "title": "One extension",
+              "text": "Probation can be extended once, by up to four weeks, with the Managing Director’s approval."
             }
           ]
         },
         {
           "type": "highlight",
-          "text": "Not meeting the standard is never an automatic dismissal. It goes to the Managing Director, who decides under PO06."
+          "text": "Not getting through a gate is never an automatic dismissal. The Managing Director decides, under PO06. Nobody carries on past a gate without the Managing Director’s approval."
         },
         {
           "type": "text",
           "style": "small",
           "text": "If something in work or life is getting in the way, say so early. A problem raised in time is one we solve together."
+        }
+      ]
+    },
+    {
+      "id": "forms",
+      "look": "tint",
+      "blocks": [
+        {
+          "type": "eyebrow",
+          "text": "Section 7 of 7 | Your Probation"
+        },
+        {
+          "type": "heading",
+          "text": "The forms you will see"
+        },
+        {
+          "type": "cards",
+          "layout": "columns",
+          "cards": [
+            {
+              "title": "Training Plan (HR33)",
+              "text": "Weeks 1 to 4. Your trainer signs each line, then you score your confidence and sign."
+            },
+            {
+              "title": "Probation Review (HR22)",
+              "text": "One form for all 20 weeks. It holds your job description scores, your five reviews and each gate."
+            },
+            {
+              "title": "Values Questionnaire (HR34)",
+              "text": "Completed by your Line Manager at weeks 12 and 20."
+            }
+          ]
+        },
+        {
+          "type": "highlight",
+          "text": "On the forms, the boxes with a green edge are yours to fill in."
+        },
+        {
+          "type": "text",
+          "style": "small",
+          "text": "All three are in the IMS folder, or ask Cora."
         }
       ]
     },
@@ -315,7 +631,7 @@
             {
               "title": "Your Line Manager",
               "points": [
-                "A training plan for weeks 1 to 4",
+                "A training plan for weeks 1 to 4, and a plan for weeks 5 to 8 after your first review",
                 "Your weekly number, and what good looks like",
                 "Reviews held on the dates in the diary",
                 "Straight, fair feedback with examples"

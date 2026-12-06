@@ -12,7 +12,7 @@
     { "id": "4-safety", "minutes": 20, "slides": "slides/4-safety.json", "quiz": "quizzes/4-safety.json" },
     { "id": "5-house-rules", "minutes": 15, "slides": "slides/5-house-rules.json", "quiz": "quizzes/5-house-rules.json" },
     { "id": "6-pay-and-benefits", "minutes": 15, "slides": "slides/6-pay-and-benefits.json", "quiz": "quizzes/6-pay-and-benefits.json" },
-    { "id": "7-probation", "minutes": 15, "slides": "slides/7-probation.json", "quiz": "quizzes/7-probation.json" }
+    { "id": "7-probation", "minutes": 20, "slides": "slides/7-probation.json", "quiz": "quizzes/7-probation.json" }
   ],
 
   "text": {
